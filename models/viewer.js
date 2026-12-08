@@ -23,6 +23,8 @@ wrap.appendChild(renderer.domElement);
 
 const scene = new THREE.Scene();
 const camera = new THREE.PerspectiveCamera(35, 1, 0.05, 2000);
+// Start from a 3/4 view of the loco (never at the origin, which would look straight down into the track).
+camera.position.set(12, 5.5, -15); camera.lookAt(-5.5, 1.8, 0);
 
 // --- Sky, sun and environment light (natural daylight) ---
 const sky = new Sky();
@@ -105,7 +107,20 @@ const man = person(); scene.add(man);
 // --- Vehicles ---
 const loader = new GLTFLoader(); loader.setMeshoptDecoder(MeshoptDecoder);
 let manifest = null; const cache = {}; const placed = {};
-async function getManifest() { if (!manifest) manifest = await (await fetch('models/models.json')).json(); return manifest; }
+// Retry a failed download a few times (a dropped mobile connection or a stale cache entry can fail once).
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+async function fetchRetry(url, tries = 3) {
+  let last;
+  for (let i = 0; i < tries; i++) {
+    try {
+      const r = await fetch(url, i ? { cache: 'reload' } : undefined);
+      if (!r.ok) throw new Error(`HTTP ${r.status} for ${url}`);
+      return r;
+    } catch (e) { last = e; console.warn('3D viewer: download failed, retrying', url, e); await sleep(600 * (i + 1)); }
+  }
+  throw last;
+}
+async function getManifest() { if (!manifest) manifest = await (await fetchRetry('models/models.json')).json(); return manifest; }
 function prep(root) {
   root.traverse(o => {
     if (o.isMesh) {
@@ -118,7 +133,12 @@ function prep(root) {
 async function loadModel(key) {
   if (cache[key]) return cache[key];
   const man = await getManifest(); const e = man.models[key];
-  cache[key] = new Promise((res, rej) => loader.load('models/' + e.file, g => res(prep(g.scene)), undefined, rej));
+  cache[key] = (async () => {
+    const buf = await (await fetchRetry('models/' + e.file)).arrayBuffer();
+    const g = await loader.parseAsync(buf, 'models/');
+    return prep(g.scene);
+  })();
+  cache[key].catch(() => { delete cache[key]; });
   return cache[key];
 }
 async function ensure(key) {
@@ -155,25 +175,54 @@ function showOnly(set) {
     else g.children.forEach(c => c.visible = true);
   }
 }
-const DIRS = { side: new THREE.Vector3(0, 0.06, -1), q34: new THREE.Vector3(0.95, 0.42, -0.85), top: new THREE.Vector3(0.001, 1, -0.0001) };
+// View directions (from the target toward the camera). 3/4 is a low front-side view so the side and front both show.
+const DIRS = {
+  side: new THREE.Vector3(0, 0.035, -1),
+  q34:  new THREE.Vector3(0.95, 0.30, -0.85),
+  top:  new THREE.Vector3(0.001, 1, -0.0001),
+};
+// Fit the 8 box corners in screen space (NDC). Each round: pull back / move in so the largest
+// |NDC| is 1/margin, then slide the target across the view so the projected box is centred.
+// Sliding keeps the distance, so the box stays inside after centring.
+function fitCorners(box, dir, margin) {
+  const cam = new THREE.PerspectiveCamera(camera.fov, camera.aspect, 0.05, 5000);
+  cam.up.set(0, 1, 0);
+  const tgt = box.getCenter(new THREE.Vector3());
+  const pts = [];
+  for (let i = 0; i < 8; i++) pts.push(new THREE.Vector3(i & 1 ? box.max.x : box.min.x, i & 2 ? box.max.y : box.min.y, i & 4 ? box.max.z : box.min.z));
+  let dist = Math.max(box.getSize(new THREE.Vector3()).length(), 5);
+  const lim = 1 / margin;
+  const ext = () => {
+    cam.position.copy(tgt).addScaledVector(dir, dist); cam.lookAt(tgt); cam.updateMatrixWorld(); cam.updateMatrixWorld(true); cam.updateProjectionMatrix();
+    let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+    for (const p of pts) { const q = p.clone().project(cam); x0 = Math.min(x0, q.x); x1 = Math.max(x1, q.x); y0 = Math.min(y0, q.y); y1 = Math.max(y1, q.y); }
+    return { x0, x1, y0, y1, m: Math.max(Math.abs(x0), Math.abs(x1), Math.abs(y0), Math.abs(y1)) };
+  };
+  for (let k = 0; k < 12; k++) {
+    let e = ext();
+    dist *= e.m / lim;
+    e = ext();
+    const dx = (e.x0 + e.x1) / 2, dy = (e.y0 + e.y1) / 2;
+    if (Math.abs(dx) < 1e-4 && Math.abs(dy) < 1e-4 && Math.abs(e.m - lim) < 1e-4) break;
+    const right = new THREE.Vector3().setFromMatrixColumn(cam.matrixWorld, 0);
+    const up = new THREE.Vector3().setFromMatrixColumn(cam.matrixWorld, 1);
+    const zc = tgt.clone().applyMatrix4(cam.matrixWorldInverse).z; // negative
+    const tanV = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)), tanH = tanV * camera.aspect;
+    tgt.addScaledVector(right, dx * (-zc) * tanH).addScaledVector(up, dy * (-zc) * tanV);
+  }
+  // final safety: make sure nothing is outside the margin
+  for (let k = 0; k < 4; k++) { const e = ext(); if (e.m <= lim * 1.001) break; dist *= e.m / lim; }
+  return { tgt, dist };
+}
 function fit(box, dirKey) {
   const dir = DIRS[dirKey].clone().normalize();
-  const c = box.getCenter(new THREE.Vector3());
-  camera.position.copy(c).addScaledVector(dir, 10); camera.up.set(0, 1, 0); camera.lookAt(c); camera.updateMatrixWorld();
-  const inv = camera.matrixWorldInverse.clone();
-  const tanV = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)), tanH = tanV * camera.aspect;
-  let need = 0; const p = new THREE.Vector3();
-  for (let i = 0; i < 8; i++) {
-    p.set(i & 1 ? box.max.x : box.min.x, i & 2 ? box.max.y : box.min.y, i & 4 ? box.max.z : box.min.z);
-    const q = p.clone().applyMatrix4(inv); // camera space, camera at origin looking -z
-    const depthFromC = q.z + 10; // positive toward the camera
-    need = Math.max(need, depthFromC + Math.abs(q.x) / tanH, depthFromC + Math.abs(q.y) / tanV);
-  }
-  const d = need * 1.06;
-  camera.position.copy(c).addScaledVector(dir, d);
-  camera.near = Math.max(0.05, d / 200); camera.far = d * 50 + 500; camera.updateProjectionMatrix();
-  controls.target.copy(c); controls.update();
+  const { tgt, dist } = fitCorners(box, dir, 1.05);
+  camera.position.copy(tgt).addScaledVector(dir, dist);
+  camera.up.set(0, 1, 0);
+  camera.near = Math.max(0.05, dist / 200); camera.far = dist * 50 + 500; camera.updateProjectionMatrix();
+  controls.target.copy(tgt); controls.update();
   // fit sun shadow to the selection
+  const c = box.getCenter(new THREE.Vector3());
   const size = box.getSize(new THREE.Vector3()); const r = Math.max(size.x, size.z) * 0.6 + 3;
   sunLight.position.copy(c).addScaledVector(sun, 60); sunLight.target.position.copy(c);
   const sc = sunLight.shadow.camera; sc.left = -r; sc.right = r; sc.top = r; sc.bottom = -r; sc.near = 1; sc.far = 160; sc.updateProjectionMatrix();
@@ -187,17 +236,29 @@ function caption(set) {
   capEl.innerHTML = `<b>${SETS[set].label}</b>: ${ftin(s.x)} long (${s.x.toFixed(2)} m), ${ftin(box.max.y)} tall above the rail (${box.max.y.toFixed(2)} m), ${ftin(s.z)} wide (${s.z.toFixed(2)} m). Measured from the 3D model. The person is 6 ft tall; the track is 3 ft gauge.`;
   srcEl.innerHTML = 'Model source: ' + SETS[set].keys.map(k => `${man.models[k].label} — ${man.models[k].rev}`).join('; ') + '. PROPOSED design, not for fabrication.';
 }
+// Box used for framing: the selected car(s). The 6 ft person beside the track is added only if it
+// makes the framing distance grow by at most 45 %, so the car fills the viewer and the person stays in view.
+function frameBox(box) {
+  const withMan = box.clone().expandByObject(man);
+  const dir = DIRS[view].clone().normalize();
+  const a = fitCorners(box, dir, 1.05).dist, b = fitCorners(withMan, dir, 1.05).dist;
+  return b <= a * 1.45 ? withMan : box.clone();
+}
 async function select(set, v) {
   current = set; if (v) view = v; userMoved = false;
   setActive();
   statusEl.textContent = 'Loading…'; statusEl.hidden = false;
   try {
     await Promise.all(SETS[set].keys.map(ensure));
-  } catch (e) { statusEl.textContent = 'Could not load the 3D model. Please reload the page.'; console.error(e); return; }
+  } catch (e) {
+    statusEl.textContent = 'Could not load the 3D model. Please reload the page.';
+    window.__pfError = String(e && e.message || e);
+    console.error('3D viewer: model load failed', e); return;
+  }
   statusEl.hidden = true;
   showOnly(set);
   const box = selectionBox(set);
-  placePerson(box); fit(box.clone().expandByObject(man), view); caption(set);
+  placePerson(box); fit(frameBox(box), view); caption(set);
   window.__pf = { box: box.clone(), set, view, camera: camera.position.clone() };
 }
 function setActive() {
@@ -214,13 +275,13 @@ controls.addEventListener('start', () => { userMoved = true; });
 function resize() {
   const w = wrap.clientWidth, h = wrap.clientHeight; if (!w || !h) return;
   renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix();
-  if (manifest && Object.keys(placed).length) { const box = selectionBox(current); if (!box.isEmpty()) fit(box.clone().expandByObject(man), view); }
+  if (manifest && Object.keys(placed).length) { const box = selectionBox(current); if (!box.isEmpty()) fit(frameBox(box), view); }
 }
 new ResizeObserver(resize).observe(wrap);
 window.addEventListener('orientationchange', () => setTimeout(resize, 250));
 
 document.querySelectorAll('[data-set]').forEach(b => b.addEventListener('click', () => select(b.dataset.set)));
-document.querySelectorAll('[data-view]').forEach(b => b.addEventListener('click', () => { view = b.dataset.view; setActive(); const box = selectionBox(current); if (!box.isEmpty()) fit(box.clone().expandByObject(man), view); window.__pf && (window.__pf.view = view); }));
+document.querySelectorAll('[data-view]').forEach(b => b.addEventListener('click', () => { view = b.dataset.view; setActive(); const box = selectionBox(current); if (!box.isEmpty()) fit(frameBox(box), view); window.__pf && (window.__pf.view = view); }));
 
 renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
 resize();

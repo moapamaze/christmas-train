@@ -3,15 +3,34 @@
 <title>3D model · Pulsipher Farms Christmas Train</title>
 <meta name="description" content="True-scale 3D model of the Pulsipher Farms Christmas Train.">
 <link rel="stylesheet" href="site.css"><link rel="stylesheet" href="site-chrome.css"><script type="importmap">{"imports":{"three":"./vendor/three/three.module.min.js","three/addons/":"./vendor/three/addons/"}}</script>
-</head><body>
+<style>
+/* 3D page on phones: compact heading, viewer straight after the buttons, wide rather than tall so the loco fills it. */
+@media (max-width: 760px) {
+  body.page-3d main{padding-top:6px}
+  body.page-3d h1{font-size:24px;margin:2px 0 6px}
+  body.page-3d .viewer-controls{display:flex;flex-wrap:wrap;gap:0 10px}
+  body.page-3d .btns{margin:3px 0}
+  body.page-3d .btns button{font-size:14px;padding:6px 10px;min-height:36px}
+  body.page-3d #viewer{height:auto;aspect-ratio:4/3;min-height:0;max-height:72svh}
+  body.page-3d main{display:flex;flex-direction:column}
+  body.page-3d main > *{order:5}
+  body.page-3d main > h1{order:1}
+  body.page-3d main > .viewer-controls{order:2}
+  body.page-3d main > #viewer{order:3}
+  body.page-3d main > .lead{order:4;font-size:15px;margin:10px 0 4px}
+}
+</style>
+</head><body class="page-3d">
 <header class="pf-header"><div class="in"><a class="pf-brand" href="index.html">Pulsipher Farms Christmas Train<small>PUBLIC DESIGN RECORD</small></a><nav class="pf-nav" aria-label="Main"><a href="index.html">Home</a><a href="3d.html" aria-current="page">3D model</a><a href="locomotive.html">Locomotive</a><a href="tender.html">Tender</a><a href="coaches.html">Coaches</a><a href="track.html">Track</a><a href="electrical.html">Electrical</a><a href="drawings-index.html">Drawings</a><a href="status.html">Status</a><a href="archive.html">Archive</a></nav></div></header>
 <main>
 
 <h1>3D model</h1>
 <p class="lead">True scale, built straight from the current CAD files. Drag to turn, pinch to zoom, two fingers to move. The person standing by the track is 6 ft tall.</p>
+<div class="viewer-controls">
 <div class="btns" role="group" aria-label="What to show">
 <button data-set="train">Whole train</button><button data-set="loco" aria-pressed="true">Loco</button><button data-set="tender">Tender</button><button data-set="coach">Coach</button><button data-set="coachA">Coach C4</button></div>
 <div class="btns" role="group" aria-label="View"><button data-view="side">Side</button><button data-view="q34" aria-pressed="true">3/4</button><button data-view="top">Top</button></div>
+</div>
 <div id="viewer"><div id="v-status">Loading the 3D model…</div></div>
 <p class="viewer-meta" id="v-caption"></p>
 <p class="small" id="v-source"></p>
