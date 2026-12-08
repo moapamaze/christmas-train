@@ -1,89 +1,36 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Current basis · Pulsipher Farms Christmas Train</title>
-  <link rel="stylesheet" href="site-chrome.css">
-  <style>
-    :root { --navy:#17364a; --ink:#203747; --muted:#5b6e70; --paper:#f4f6f4; --line:#d7dfd9; }
-    * { box-sizing: border-box; }
-    body { margin: 0; font: 16px/1.55 system-ui, sans-serif; color: var(--ink); background: var(--paper); }
-    a { color: #245e4e; }
-    main { max-width: 980px; margin: 0 auto; padding: 32px 24px 80px; }
-    h1 { font-size: clamp(28px, 4vw, 42px); font-weight: 650; letter-spacing: -1px; color: var(--navy); margin: 0 0 12px; }
-    h2 { font-size: 20px; color: var(--navy); margin: 32px 0 10px; }
-    .lead { color: var(--muted); font-size: 18px; margin: 0 0 24px; }
-    table { border-collapse: collapse; width: 100%; margin: 8px 0 18px; font-size: 15px; background: #fff; }
-    th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
-    th { background: #e9ede7; color: var(--navy); }
-    .note { border: 1px solid #dfd3ae; background: #faf4e5; color: #69552d; border-radius: 8px; padding: 14px 18px; margin: 0 0 24px; }
-    .warn { border: 1px solid #c9a0a0; background: #f8ecec; color: #5a1e1e; border-radius: 8px; padding: 14px 18px; margin: 0 0 24px; }
-    ul { margin: 0 0 18px; padding-left: 20px; }
-    .kicker { font-size: 11px; font-weight: 750; letter-spacing: 1.8px; color: #61736f; margin: 0 0 10px; }
-  </style>
-</head>
-<body>
-  <div class="pf-banner" role="status">
-    <span class="pf-stamp">PROPOSED — not for fabrication until PE review</span>
-    <span class="pf-revs">Current revs: loco v13AB study · coach v16s (v16r superseded) · tender r20f5 · 5 December 2026, America/Los_Angeles. Nothing has been physically tested. See <a href="status.html">current basis</a>.</span>
-  </div>
-  <header class="pf-fallback-header">
-    <a class="pf-brand" href="index.html"><b>PF</b><span>PULSIPHER FARMS<small>CHRISTMAS TRAIN</small></span></a>
-    <nav aria-label="Main navigation">
-      <a href="index.html">Home</a>
-      <a href="drawings-index.html">Drawings</a>
-      <a href="locomotive.html">Locomotive</a>
-      <a href="coaches.html">Coaches</a>
-      <a href="3d.html">3D</a>
-      <a href="status.html" aria-current="page">Status</a>
-      <a href="engineering-index.html">Engineering</a>
-    </nav>
-  </header>
-  <main>
-    <p class="kicker">CURRENT BASIS</p>
-    <h1>Current design status</h1>
-    <p class="lead">Updated 5 December 2026, America/Los_Angeles. This page is the public status of record for the website. Where an older workshop page disagrees with this page, this page wins.</p>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Status · Pulsipher Farms Christmas Train</title>
+<meta name="description" content="Current revisions, owner decisions and open items.">
+<link rel="stylesheet" href="site.css"><link rel="stylesheet" href="site-chrome.css">
+</head><body>
+<header class="pf-header"><div class="in"><a class="pf-brand" href="index.html">Pulsipher Farms Christmas Train<small>PUBLIC DESIGN RECORD</small></a><nav class="pf-nav" aria-label="Main"><a href="index.html">Home</a><a href="3d.html">3D model</a><a href="locomotive.html">Locomotive</a><a href="tender.html">Tender</a><a href="coaches.html">Coaches</a><a href="track.html">Track</a><a href="electrical.html">Electrical</a><a href="drawings-index.html">Drawings</a><a href="status.html" aria-current="page">Status</a><a href="archive.html">Archive</a></nav></div></header>
+<main>
 
-    <p class="warn"><strong>PROPOSED — not for fabrication until PE review.</strong> Every figure here is a desk calculation or a supplier rating. No vehicle or component has been built, weighed or tested, and nothing has been reviewed or stamped by a professional engineer.</p>
+<h1>Status and open items</h1>
+<p class="lead">What is current as of 5 December 2026. Everything here is <span class="tag">PROPOSED</span>: nothing is built, weighed, tested or PE-reviewed, and the plan is not finished.</p>
+<h2>Current revisions</h2>
+<div class="tbl"><table><tr><th>Part</th><th>Revision</th><th>Note</th></tr><tr><td>Locomotive No. 27</td><td>v13AB (Z2N) study</td><td>Candidate of record; 19,852 kg; passes the four proposed checks with thin margins</td></tr><tr><td>Tender</td><td>r20f5</td><td>Rear cord post extended; weight items to confirm by weighing</td></tr><tr><td>Coaches C1–C4</td><td>v16s</td><td>Replaces v16r; stress pass and owner decisions pending</td></tr><tr><td>Track</td><td>basis rev 3.2o7 (provisional)</td><td>60 lb rail, 36 in gauge</td></tr><tr><td>Electrical</td><td>E3.7 + E3.8 staged</td><td>add.15 queued</td></tr><tr><td>3D web models</td><td>loco CAD v13T, tender CAD r20f2, coach CAD v16s</td><td>Built 5 Dec 2026 from the STEP files</td></tr><tr><td>Shop drawings</td><td>being finalized</td><td>Each sheet will be its own page; old sheets are in the archive</td></tr></table></div>
+<h2>Decisions waiting on the owner</h2>
+<ul class="plain">
+<li>Whistle: A (single chime, light) or B (three-chime, heavier) — only if needed.</li>
+<li>Coach wall relief at the pivot — after the stress check passes.</li>
+<li>Drawbar pin joint renewal interval (rule 16).</li>
+<li>What the 23 mph wind hold means for run hours and the calendar.</li>
+<li>Power at the siding.</li>
+<li>Possibly: loco roof walking policy (walk strip or no-step roof).</li>
+</ul>
+<h2>Design work in progress</h2>
+<ul class="plain">
+<li>Loco: aluminium bow corner check, roof foot load, mass list check, v13AB shop sheets.</li>
+<li>Coaches: v16s follow-ups and the shop sheet reissue.</li>
+<li>Stress checks for the loco (v13AB) and coaches (v16s).</li>
+<li>Tender: shop sheets, jacking drawing, pin fit (queued).</li>
+</ul>
+<h2>Limits that stay</h2>
+<ul class="plain"><li>Wheel wear limit 13 mm. Emergency-stop entry speed 4.5 mph. No sand. Designs kept simple and off-the-shelf; custom parts are flagged.</li></ul>
 
-    <h2>Revisions now in force (proposed)</h2>
-    <table>
-      <tr><th>Vehicle</th><th>Current rev</th><th>Notes</th></tr>
-      <tr>
-        <td>Locomotive No. 27</td>
-        <td>v13AB study</td>
-        <td>Staged study, not adopted, and not a fabrication release. Aluminium roof bows (Z2) and the nose stack removed (Z2N). Proposed study mass 19,852.10 kg for the Z2N configuration. Source: v13AB results, 5 Dec 2026. The earlier site figure of 20,406.36 kg (ML-2, 2 Nov 2026) is superseded as the current basis.</td>
-      </tr>
-      <tr>
-        <td>Coaches C1–C4</td>
-        <td>v16s</td>
-        <td>Proposed staged package. v16s supersedes v16r. Pivot plate and gusset are A572 Grade 50 with a mill certificate required. Floor-cut tolerance is still missing. Earlier “c502 headroom” figures on coach documents are withdrawn. The November 2026 F7 r5b ledger on this site is not the current coach basis.</td>
-      </tr>
-      <tr>
-        <td>Tender</td>
-        <td>r20f5</td>
-        <td>Proposed. Staged from r20f4 after the J-AC rear-saddle Z980 ruling (4 Dec 2026). Catalogue figures are not vendor-confirmed. The November 2026 site figure of 8,993.3 kg (TB-3.15e) is a historical published ledger, not a new r20f5 weigh.</td>
-      </tr>
-    </table>
-
-    <h2>Still settled from earlier rulings</h2>
-    <ul>
-      <li>The locomotive is <b>No. 27</b>. The train has <b>four coaches</b>: C1–C3 regular, plus C4 with wheelchair boarding.</li>
-      <li>Track: <b>60 lb bolted relay rail</b>, level layout F (vehicles are still checked at a conservative 2% grade).</li>
-      <li>The sand system is deleted. The sand dome stays as cosmetic trim only.</li>
-      <li>Operating speed basis remains 6 mph governed, with a 7 mph independent overspeed trip to emergency brake, pending PE confirmation.</li>
-      <li>The DF1 bogie remains on hold. The coach baseline is the current coach package on L3 trucks.</li>
-    </ul>
-
-    <h2>Drawings</h2>
-    <p>Browse the <a href="drawings-index.html">current drawing sheets</a> one sheet at a time. Each sheet has a title, revision, date and a PDF link. A combined multi-page book is not published. The November 2026 overview set is kept in the <a href="archive.html">archive</a> and is labelled superseded.</p>
-
-    <h2>Historical site ledger (2 November 2026)</h2>
-    <p class="note">The file <a href="data/mass_ledger.json">data/mass_ledger.json</a> (rev ML-2) is the ledger that was published with this site on 2 November 2026. It is retained as a historical record. It is not the current design basis. Do not use it for new work.</p>
-
-    <p>Workshop and engineering pages written before this update remain available. They carry a banner pointing here. Earlier alternatives are listed on the <a href="archive.html">archive</a> page.</p>
-  </main>
-  <script src="site-chrome.js" defer></script>
-</body>
-</html>
+</main>
+<footer class="pf-foot">Pulsipher Farms Christmas Train, Logandale, Nevada · Public design record, updated 5 December 2026 · PROPOSED design: not for building until a Nevada professional engineer reviews it · No prices are published on this site · <a href="archive.html">Archive of older pages</a></footer>
+<script src="site-chrome.js" defer></script>
+</body></html>
