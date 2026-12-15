@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><base href="../../"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D model · Pulsipher Farms Christmas Train</title>
+<meta name="description" content="True-scale 3D model of the Pulsipher Farms Christmas Train.">
+<link rel="stylesheet" href="site.css"><link rel="stylesheet" href="site-chrome.css"><script type="importmap">{"imports":{"three":"./vendor/three/three.module.min.js","three/addons/":"./vendor/three/addons/"}}</script>
+<style>
+/* 3D page on phones: compact heading, viewer straight after the buttons, wide rather than tall so the loco fills it. */
+@media (max-width: 760px) {
+  body.page-3d main{padding-top:6px}
+  body.page-3d h1{font-size:24px;margin:2px 0 6px}
+  body.page-3d .viewer-controls{display:flex;flex-wrap:wrap;gap:0 10px}
+  body.page-3d .btns{margin:3px 0}
+  body.page-3d .btns button{font-size:14px;padding:6px 10px;min-height:36px}
+  body.page-3d #viewer{height:auto;aspect-ratio:4/3;min-height:0;max-height:72svh}
+  body.page-3d main{display:flex;flex-direction:column}
+  body.page-3d main > *{order:5}
+  body.page-3d main > h1{order:1}
+  body.page-3d main > .viewer-controls{order:2}
+  body.page-3d main > #viewer{order:3}
+  body.page-3d main > .lead{order:4;font-size:15px;margin:10px 0 4px}
+}
+</style>
+</head><body class="page-3d">
+<header class="pf-header"><div class="in"><a class="pf-brand" href="index.html">Pulsipher Farms Christmas Train<small>PUBLIC DESIGN RECORD</small></a><nav class="pf-nav" aria-label="Main"><a href="index.html">Home</a><a href="3d.html" aria-current="page">3D model</a><a href="locomotive.html">Locomotive</a><a href="tender.html">Tender</a><a href="coaches.html">Coaches</a><a href="track.html">Track</a><a href="electrical.html">Electrical</a><a href="drawings-index.html">Drawings</a><a href="status.html">Status</a><a href="archive.html">Archive</a></nav></div></header>
+<main>
+<div class="note"><b>Archived copy.</b> This is the 3D model page as it was before the 15 December 2026 roof-bow and 3D model update. It is not the current design. See the <a href="status.html">current build progress</a>.</div>
+
+<h1>3D model</h1>
+<p class="lead">True scale, built straight from the current CAD files. Drag to turn, pinch to zoom, two fingers to move. The person standing by the track is 6 ft tall.</p>
+<div class="viewer-controls">
+<div class="btns" role="group" aria-label="What to show">
+<button data-set="train">Whole train</button><button data-set="loco" aria-pressed="true">Loco</button><button data-set="tender">Tender</button><button data-set="coach">Coach</button><button data-set="coachA">Coach C4</button></div>
+<div class="btns" role="group" aria-label="View"><button data-view="side">Side</button><button data-view="q34" aria-pressed="true">3/4</button><button data-view="top">Top</button></div>
+</div>
+<div id="viewer"><div id="v-status">Loading the 3D model…</div></div>
+<p class="viewer-meta" id="v-caption"></p>
+<p class="small" id="v-source"></p>
+<noscript><p class="note">The 3D model needs JavaScript and WebGL.</p></noscript>
+<h2>About this model</h2>
+<ul class="plain">
+<li><span class="tag">PROPOSED</span> Made from the CAD solid models of record: loco <b>v13T</b> (the newest full loco solid model; the v13AB changes are inside the body and are listed below), tender <b>r20f2 geometry</b> (newest tender solid model in the r20f5 package), coaches <b>v16s</b>. No shapes were added or made up.</li>
+<li>Colours follow the Trim finish plan: gloss black loco and tender, black frames and trucks, bare steel wheel treads, brass-look side rods, wood-grain lower coach panels, cream window band and dark chestnut letterboard. The CAD files carry no colours, so colours are assigned by part name.</li>
+<li>The track is drawn to the track basis: 36 in gauge, 60 lb rail (simplified rail shape from its published size), 6 x 8 in x 6 ft ties every 21.8 in, on ballast.</li>
+<li>Cars are spaced by their drawbars on straight track (loco to tender 1,550 mm pin to pin, the others 1,473 mm).</li>
+</ul>
+<h3>Not in the CAD yet <span class="tag missing">MISSING</span></h3>
+<ul class="plain">
+<li>Loco: the v13AB aluminium roof bows and nose ballast change (both hidden inside the body), the DB-1550 drawbar eye update, and the Trim items — boiler bands, handrails, bell, whistle, headlamp, number plates.</li>
+<li>Tender: the r20f5 80 mm extension of the rear cord post; lettering.</li>
+<li>Coaches: seats and interior, lettering and decor. Roof colour is not set yet.</li>
+</ul>
+<p class="small">Files: <a href="models/models.json">model list with source revisions and file checksums</a>. Old models from November are in the <a href="archive.html">archive</a>.</p>
+<script type="module" src="models/viewer.js"></script>
+</main>
+<footer class="pf-foot">Pulsipher Farms Christmas Train, Logandale, Nevada · Public design record, updated 5 December 2026 · PROPOSED design: not for building until a Nevada professional engineer reviews it · No prices are published on this site · <a href="archive.html">Archive of older pages</a></footer>
+<script src="site-chrome.js" defer></script>
+</body></html>
