@@ -1,6 +1,889 @@
 {
-  "generated": "2026-12-07",
-  "status": "PROPOSED",
-  "note": "Current sheets will appear here as they are issued. Not for fabrication until PE review.",
-  "sheets": []
+ "generated": "2026-12-15",
+ "status": "PROPOSED",
+ "note": "Current drawing sheets posted for review, each on its own page. FOR REVIEW - PROPOSED - not issued for construction, not PE-reviewed.",
+ "sheets": [
+  {
+   "number": "L-102 sheet 1 of 5",
+   "title": "Locomotive frame: views",
+   "rev": "B",
+   "date": "2026-12-09",
+   "group": "loco",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/L-102-1.html",
+   "pdf": "drawings-current/sheets/L-102-1.pdf",
+   "thumbnail": "drawings-current/thumbs/L-102-1.jpg",
+   "sha256": "7b76db259dfab64fa356ac5cc4dc79edd42773a17627f88da85583d93922d09f",
+   "keywords": [
+    "L-102 sheet 1 of 5",
+    "Locomotive frame: views",
+    "loco"
+   ],
+   "parts": []
+  },
+  {
+   "number": "L-102 sheet 2 of 5",
+   "title": "Locomotive frame: sections and details",
+   "rev": "B",
+   "date": "2026-12-09",
+   "group": "loco",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/L-102-2.html",
+   "pdf": "drawings-current/sheets/L-102-2.pdf",
+   "thumbnail": "drawings-current/thumbs/L-102-2.jpg",
+   "sha256": "6b3841c2dd118e057c83622d495ab737c70d70e824859694999a71a082211ddf",
+   "keywords": [
+    "L-102 sheet 2 of 5",
+    "Locomotive frame: sections and details",
+    "loco"
+   ],
+   "parts": []
+  },
+  {
+   "number": "L-102 sheet 3 of 5",
+   "title": "Locomotive frame: cut list",
+   "rev": "B",
+   "date": "2026-12-09",
+   "group": "loco",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/L-102-3.html",
+   "pdf": "drawings-current/sheets/L-102-3.pdf",
+   "thumbnail": "drawings-current/thumbs/L-102-3.jpg",
+   "sha256": "a6d5cd3dc9a26ec9dcb1e39dcb96bdb37129e0b50a6e9a32c8f66898b9368fee",
+   "keywords": [
+    "L-102 sheet 3 of 5",
+    "Locomotive frame: cut list",
+    "loco"
+   ],
+   "parts": []
+  },
+  {
+   "number": "L-102 sheet 4 of 5",
+   "title": "Locomotive frame: holes and grab irons",
+   "rev": "B",
+   "date": "2026-12-09",
+   "group": "loco",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/L-102-4.html",
+   "pdf": "drawings-current/sheets/L-102-4.pdf",
+   "thumbnail": "drawings-current/thumbs/L-102-4.jpg",
+   "sha256": "6878f74fd28b457ad4690ebc73e995922a2855aa242de548d5ae8f2e910903e0",
+   "keywords": [
+    "L-102 sheet 4 of 5",
+    "Locomotive frame: holes and grab irons",
+    "loco"
+   ],
+   "parts": []
+  },
+  {
+   "number": "L-102 sheet 5 of 5",
+   "title": "Locomotive frame: notes and open items",
+   "rev": "B",
+   "date": "2026-12-09",
+   "group": "loco",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/L-102-5.html",
+   "pdf": "drawings-current/sheets/L-102-5.pdf",
+   "thumbnail": "drawings-current/thumbs/L-102-5.jpg",
+   "sha256": "d33ee5f58dbcf33fa3304c0c2808151a2a3d6c107b6a1ed3fb30872234d5f54a",
+   "keywords": [
+    "L-102 sheet 5 of 5",
+    "Locomotive frame: notes and open items",
+    "loco"
+   ],
+   "parts": []
+  },
+  {
+   "number": "L-102R sheet 1 of 3",
+   "title": "Frame weld map",
+   "rev": "B",
+   "date": "2026-12-09",
+   "group": "loco",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/L-102R-1.html",
+   "pdf": "drawings-current/sheets/L-102R-1.pdf",
+   "thumbnail": "drawings-current/thumbs/L-102R-1.jpg",
+   "sha256": "025c9e82af91fb250cb107efeda56888979a1f1c3ffad6aaea78794562ea2f3a",
+   "keywords": [
+    "L-102R sheet 1 of 3",
+    "Frame weld map",
+    "loco"
+   ],
+   "parts": []
+  },
+  {
+   "number": "L-102R sheet 2 of 3",
+   "title": "Frame weld schedule",
+   "rev": "B",
+   "date": "2026-12-09",
+   "group": "loco",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/L-102R-2.html",
+   "pdf": "drawings-current/sheets/L-102R-2.pdf",
+   "thumbnail": "drawings-current/thumbs/L-102R-2.jpg",
+   "sha256": "0a17fa6c23e53534835b5aac4b44dafb2a58785bc18a5f6c938fc0807148d4df",
+   "keywords": [
+    "L-102R sheet 2 of 3",
+    "Frame weld schedule",
+    "loco"
+   ],
+   "parts": []
+  },
+  {
+   "number": "L-102R sheet 3 of 3",
+   "title": "Frame tolerances and open items",
+   "rev": "B",
+   "date": "2026-12-09",
+   "group": "loco",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/L-102R-3.html",
+   "pdf": "drawings-current/sheets/L-102R-3.pdf",
+   "thumbnail": "drawings-current/thumbs/L-102R-3.jpg",
+   "sha256": "1d15d97311940d7ac23cfcaf4785baa526b7f5b938581839c929f3454f541065",
+   "keywords": [
+    "L-102R sheet 3 of 3",
+    "Frame tolerances and open items",
+    "loco"
+   ],
+   "parts": []
+  },
+  {
+   "number": "L-104.3 sheet 1 of 2",
+   "title": "Rear drawbar pocket: views and details",
+   "rev": "D",
+   "date": "2026-12-10",
+   "group": "loco",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/L-104.3-1.html",
+   "pdf": "drawings-current/sheets/L-104.3-1.pdf",
+   "thumbnail": "drawings-current/thumbs/L-104.3-1.jpg",
+   "sha256": "9a13b504b369a358ac7582f8f312c656318518d306160e3664cb05059d2b5167",
+   "keywords": [
+    "L-104.3 sheet 1 of 2",
+    "Rear drawbar pocket: views and details",
+    "loco"
+   ],
+   "parts": []
+  },
+  {
+   "number": "L-104.3 sheet 2 of 2",
+   "title": "Rear drawbar pocket: welds, holes and open items",
+   "rev": "D",
+   "date": "2026-12-10",
+   "group": "loco",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/L-104.3-2.html",
+   "pdf": "drawings-current/sheets/L-104.3-2.pdf",
+   "thumbnail": "drawings-current/thumbs/L-104.3-2.jpg",
+   "sha256": "552cf72f2e7159ff66fc697ae9b5fd9750d131112e82f17955839c1f29258015",
+   "keywords": [
+    "L-104.3 sheet 2 of 2",
+    "Rear drawbar pocket: welds, holes and open items",
+    "loco"
+   ],
+   "parts": []
+  },
+  {
+   "number": "L-106 sheet 1 of 3",
+   "title": "Cab steps and grab irons: views",
+   "rev": "B",
+   "date": "2026-12-09",
+   "group": "loco",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/L-106-1.html",
+   "pdf": "drawings-current/sheets/L-106-1.pdf",
+   "thumbnail": "drawings-current/thumbs/L-106-1.jpg",
+   "sha256": "07ba6076cf563409f8a53080d8b32e96203b7559a1d26d796153b2ee4d83a13b",
+   "keywords": [
+    "L-106 sheet 1 of 3",
+    "Cab steps and grab irons: views",
+    "loco"
+   ],
+   "parts": []
+  },
+  {
+   "number": "L-106 sheet 2 of 3",
+   "title": "Cab steps and grab irons: step detail, cut list and holes",
+   "rev": "B",
+   "date": "2026-12-09",
+   "group": "loco",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/L-106-2.html",
+   "pdf": "drawings-current/sheets/L-106-2.pdf",
+   "thumbnail": "drawings-current/thumbs/L-106-2.jpg",
+   "sha256": "88cb01f6576ff0f44803a8d5729ae116f922431387fbbc6c6a3f0787dccc0641",
+   "keywords": [
+    "L-106 sheet 2 of 3",
+    "Cab steps and grab irons: step detail, cut list and holes",
+    "loco"
+   ],
+   "parts": []
+  },
+  {
+   "number": "L-106 sheet 3 of 3",
+   "title": "Cab steps and grab irons: notes and open items",
+   "rev": "B",
+   "date": "2026-12-09",
+   "group": "loco",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/L-106-3.html",
+   "pdf": "drawings-current/sheets/L-106-3.pdf",
+   "thumbnail": "drawings-current/thumbs/L-106-3.jpg",
+   "sha256": "652e70b552887affec9beb0df35ec6617d84730dd217604149c5a5820c3d0418",
+   "keywords": [
+    "L-106 sheet 3 of 3",
+    "Cab steps and grab irons: notes and open items",
+    "loco"
+   ],
+   "parts": []
+  },
+  {
+   "number": "L-111 sheet 1 of 3",
+   "title": "Cab: views",
+   "rev": "B",
+   "date": "2026-12-09",
+   "group": "loco",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/L-111-1.html",
+   "pdf": "drawings-current/sheets/L-111-1.pdf",
+   "thumbnail": "drawings-current/thumbs/L-111-1.jpg",
+   "sha256": "4f9ebe5bd8ee1a1f2fc307e801f182668d6500dad74b28c7b9cc6bf137338da0",
+   "keywords": [
+    "L-111 sheet 1 of 3",
+    "Cab: views",
+    "loco"
+   ],
+   "parts": []
+  },
+  {
+   "number": "L-111 sheet 2 of 3",
+   "title": "Cab: cut list",
+   "rev": "B",
+   "date": "2026-12-09",
+   "group": "loco",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/L-111-2.html",
+   "pdf": "drawings-current/sheets/L-111-2.pdf",
+   "thumbnail": "drawings-current/thumbs/L-111-2.jpg",
+   "sha256": "4a0bd77f5aba546f16a0b12f5869a7e556dfd6ee2d6e7291660a84ba83240662",
+   "keywords": [
+    "L-111 sheet 2 of 3",
+    "Cab: cut list",
+    "loco"
+   ],
+   "parts": []
+  },
+  {
+   "number": "L-111 sheet 3 of 3",
+   "title": "Cab: holes, notes and open items",
+   "rev": "B",
+   "date": "2026-12-09",
+   "group": "loco",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/L-111-3.html",
+   "pdf": "drawings-current/sheets/L-111-3.pdf",
+   "thumbnail": "drawings-current/thumbs/L-111-3.jpg",
+   "sha256": "ad853948be85db4b7b3b570a1d0ecd10742122e4ff43b56801e92e635f504baf",
+   "keywords": [
+    "L-111 sheet 3 of 3",
+    "Cab: holes, notes and open items",
+    "loco"
+   ],
+   "parts": []
+  },
+  {
+   "number": "L-103.2",
+   "title": "Final drive unit: motor, chain and hub",
+   "rev": "L4.2",
+   "date": "2026-10-28",
+   "group": "loco",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/L-103.2.html",
+   "pdf": "drawings-current/sheets/L-103.2.pdf",
+   "thumbnail": "drawings-current/thumbs/L-103.2.jpg",
+   "sha256": "0bb9f93dc1cf4969c8b7637d7e17969481d689c3a3ff5cca718f713b4e901606",
+   "keywords": [
+    "L-103.2",
+    "Final drive unit: motor, chain and hub",
+    "loco"
+   ],
+   "parts": []
+  },
+  {
+   "number": "L-103",
+   "title": "Final drive and motor mounting: shop detail",
+   "rev": "L4.2-R",
+   "date": "2026-10-28",
+   "group": "loco",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/L-103.html",
+   "pdf": "drawings-current/sheets/L-103.pdf",
+   "thumbnail": "drawings-current/thumbs/L-103.jpg",
+   "sha256": "57d5efab98955e557671054711620281cdca8bdbde5b199d50b9cde1035fc18a",
+   "keywords": [
+    "L-103",
+    "Final drive and motor mounting: shop detail",
+    "loco"
+   ],
+   "parts": []
+  },
+  {
+   "number": "L-103-TP",
+   "title": "Traction pin hanger",
+   "rev": "E11-S5",
+   "date": "2026-10-28",
+   "group": "loco",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/L-103-TP.html",
+   "pdf": "drawings-current/sheets/L-103-TP.pdf",
+   "thumbnail": "drawings-current/thumbs/L-103-TP.jpg",
+   "sha256": "ab770de4aacfd721d6e29af33b72a3249a43b730435de4ae359bf5b3e8cc1a17",
+   "keywords": [
+    "L-103-TP",
+    "Traction pin hanger",
+    "loco"
+   ],
+   "parts": []
+  },
+  {
+   "number": "L-105",
+   "title": "Locomotive hydraulic routing: shop detail",
+   "rev": "L4.2-R",
+   "date": "2026-10-28",
+   "group": "loco",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/L-105.html",
+   "pdf": "drawings-current/sheets/L-105.pdf",
+   "thumbnail": "drawings-current/thumbs/L-105.jpg",
+   "sha256": "9ba3a43ca909cea669ab74398d270188b07d6f3bf1a8aef70c252be4cef67af5",
+   "keywords": [
+    "L-105",
+    "Locomotive hydraulic routing: shop detail",
+    "loco"
+   ],
+   "parts": []
+  },
+  {
+   "number": "L-107L",
+   "title": "Running-board supports, bearers and brackets",
+   "rev": "L",
+   "date": "2026-10-28",
+   "group": "loco",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/L-107L.html",
+   "pdf": "drawings-current/sheets/L-107L.pdf",
+   "thumbnail": "drawings-current/thumbs/L-107L.jpg",
+   "sha256": "4b9ad5582979bb8d8d337df811bcb6d1bb9ecda1b10899ff17028757b7889bc4",
+   "keywords": [
+    "L-107L",
+    "Running-board supports, bearers and brackets",
+    "loco"
+   ],
+   "parts": []
+  },
+  {
+   "number": "L-108",
+   "title": "Boiler barrel shell, formers, bands and saddle",
+   "rev": "L4",
+   "date": "2026-10-28",
+   "group": "loco",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/L-108.html",
+   "pdf": "drawings-current/sheets/L-108.pdf",
+   "thumbnail": "drawings-current/thumbs/L-108.jpg",
+   "sha256": "1e98d1eb490250bfaff4d9d4a0d505a03d1ab1021c57bd204429006f5f3e0278",
+   "keywords": [
+    "L-108",
+    "Boiler barrel shell, formers, bands and saddle",
+    "loco"
+   ],
+   "parts": []
+  },
+  {
+   "number": "L-110",
+   "title": "Dome, stack, bell and whistle details",
+   "rev": "L4.1",
+   "date": "2026-10-28",
+   "group": "loco",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/L-110.html",
+   "pdf": "drawings-current/sheets/L-110.pdf",
+   "thumbnail": "drawings-current/thumbs/L-110.jpg",
+   "sha256": "ebd4b04ba884f324b84cee0dfd825853e8aad54ba62a10cb122210a13d3e359b",
+   "keywords": [
+    "L-110",
+    "Dome, stack, bell and whistle details",
+    "loco"
+   ],
+   "parts": []
+  },
+  {
+   "number": "T-201",
+   "title": "Tender general arrangement",
+   "rev": "D2",
+   "date": "2026-12-11",
+   "group": "tender",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/T-201.html",
+   "pdf": "drawings-current/sheets/T-201.pdf",
+   "thumbnail": "drawings-current/thumbs/T-201.jpg",
+   "sha256": "20791f19480a79af1bf6834c24d15608a4907411bd71bfa97a3ca40d621d2156",
+   "keywords": [
+    "T-201",
+    "Tender general arrangement",
+    "tender"
+   ],
+   "parts": []
+  },
+  {
+   "number": "T-201.2",
+   "title": "Tender underframe, drawbar boxes and bolster",
+   "rev": "D2",
+   "date": "2026-12-11",
+   "group": "tender",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/T-201.2.html",
+   "pdf": "drawings-current/sheets/T-201.2.pdf",
+   "thumbnail": "drawings-current/thumbs/T-201.2.jpg",
+   "sha256": "ba2f435e55d8d5ca08a33649a48e71b0a56b16be78d9f44bbc70b8a4fde4efce",
+   "keywords": [
+    "T-201.2",
+    "Tender underframe, drawbar boxes and bolster",
+    "tender"
+   ],
+   "parts": []
+  },
+  {
+   "number": "T-201.3",
+   "title": "Tender lug stations and lift lug",
+   "rev": "D2",
+   "date": "2026-12-11",
+   "group": "tender",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/T-201.3.html",
+   "pdf": "drawings-current/sheets/T-201.3.pdf",
+   "thumbnail": "drawings-current/thumbs/T-201.3.jpg",
+   "sha256": "e3e55deeeab2de7f1d708fec70cae004cdffb57f123397dd85783a744546a11e",
+   "keywords": [
+    "T-201.3",
+    "Tender lug stations and lift lug",
+    "tender"
+   ],
+   "parts": []
+  },
+  {
+   "number": "T-201.4",
+   "title": "Tender equipment arrangement",
+   "rev": "D2",
+   "date": "2026-12-11",
+   "group": "tender",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/T-201.4.html",
+   "pdf": "drawings-current/sheets/T-201.4.pdf",
+   "thumbnail": "drawings-current/thumbs/T-201.4.jpg",
+   "sha256": "1a75be98cf81aed70a6dac865eb2c1f771649e8502a77b43a09b1f4ae40970e6",
+   "keywords": [
+    "T-201.4",
+    "Tender equipment arrangement",
+    "tender"
+   ],
+   "parts": []
+  },
+  {
+   "number": "T-201.6 page 1 of 6",
+   "title": "Tender parts list",
+   "rev": "D2",
+   "date": "2026-12-11",
+   "group": "tender",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/T-201.6-p1.html",
+   "pdf": "drawings-current/sheets/T-201.6-p1.pdf",
+   "thumbnail": "drawings-current/thumbs/T-201.6-p1.jpg",
+   "sha256": "a1f296b6382a20b6a58ed1f1ea868fdc4ac8f304ae7c9a183ab7a0e1143cbcc6",
+   "keywords": [
+    "T-201.6 page 1 of 6",
+    "Tender parts list",
+    "tender"
+   ],
+   "parts": []
+  },
+  {
+   "number": "T-201.6 page 2 of 6",
+   "title": "Tender parts list",
+   "rev": "D2",
+   "date": "2026-12-11",
+   "group": "tender",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/T-201.6-p2.html",
+   "pdf": "drawings-current/sheets/T-201.6-p2.pdf",
+   "thumbnail": "drawings-current/thumbs/T-201.6-p2.jpg",
+   "sha256": "3e7330db0d9e53141a67e1c58b7388474c1457bd1d59c1d9a97b9151068c35cb",
+   "keywords": [
+    "T-201.6 page 2 of 6",
+    "Tender parts list",
+    "tender"
+   ],
+   "parts": []
+  },
+  {
+   "number": "T-201.6 page 3 of 6",
+   "title": "Tender parts list",
+   "rev": "D2",
+   "date": "2026-12-11",
+   "group": "tender",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/T-201.6-p3.html",
+   "pdf": "drawings-current/sheets/T-201.6-p3.pdf",
+   "thumbnail": "drawings-current/thumbs/T-201.6-p3.jpg",
+   "sha256": "dacb95dbb948cd77ba8fda124b6c41dc113e9b2340e54328a46b8d0d1987c223",
+   "keywords": [
+    "T-201.6 page 3 of 6",
+    "Tender parts list",
+    "tender"
+   ],
+   "parts": []
+  },
+  {
+   "number": "T-201.6 page 4 of 6",
+   "title": "Tender parts list",
+   "rev": "D2",
+   "date": "2026-12-11",
+   "group": "tender",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/T-201.6-p4.html",
+   "pdf": "drawings-current/sheets/T-201.6-p4.pdf",
+   "thumbnail": "drawings-current/thumbs/T-201.6-p4.jpg",
+   "sha256": "51915c455f9b881fcdecea24ced89c3d711de3a86ca374efef90dddce0afa6de",
+   "keywords": [
+    "T-201.6 page 4 of 6",
+    "Tender parts list",
+    "tender"
+   ],
+   "parts": []
+  },
+  {
+   "number": "T-201.6 page 5 of 6",
+   "title": "Tender parts list",
+   "rev": "D2",
+   "date": "2026-12-11",
+   "group": "tender",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/T-201.6-p5.html",
+   "pdf": "drawings-current/sheets/T-201.6-p5.pdf",
+   "thumbnail": "drawings-current/thumbs/T-201.6-p5.jpg",
+   "sha256": "c987b6dfe4bcd2fb24b40c3f6daf0aa0d0a781ae302d2be64a024c4b08d55d0c",
+   "keywords": [
+    "T-201.6 page 5 of 6",
+    "Tender parts list",
+    "tender"
+   ],
+   "parts": []
+  },
+  {
+   "number": "T-201.6 page 6 of 6",
+   "title": "Tender parts list",
+   "rev": "D2",
+   "date": "2026-12-11",
+   "group": "tender",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/T-201.6-p6.html",
+   "pdf": "drawings-current/sheets/T-201.6-p6.pdf",
+   "thumbnail": "drawings-current/thumbs/T-201.6-p6.jpg",
+   "sha256": "ccffb7e904f0caa13070918f7b41ccbd1b99310fd32b35995d5046bedd08890b",
+   "keywords": [
+    "T-201.6 page 6 of 6",
+    "Tender parts list",
+    "tender"
+   ],
+   "parts": []
+  },
+  {
+   "number": "C-301 sheet 1 of 3",
+   "title": "Coach general arrangement: plan and side elevation",
+   "rev": "V16S2-A",
+   "date": "2026-12-10",
+   "group": "coach",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/C-301-1.html",
+   "pdf": "drawings-current/sheets/C-301-1.pdf",
+   "thumbnail": "drawings-current/thumbs/C-301-1.jpg",
+   "sha256": "22e599662d24d24ea76be618dc88e6bea81090a5b15080f22fc388daed9a194b",
+   "keywords": [
+    "C-301 sheet 1 of 3",
+    "Coach general arrangement: plan and side elevation",
+    "coach"
+   ],
+   "parts": []
+  },
+  {
+   "number": "C-301 sheet 2 of 3",
+   "title": "Coach general arrangement: end view and cross-section",
+   "rev": "V16S2-A",
+   "date": "2026-12-10",
+   "group": "coach",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/C-301-2.html",
+   "pdf": "drawings-current/sheets/C-301-2.pdf",
+   "thumbnail": "drawings-current/thumbs/C-301-2.jpg",
+   "sha256": "6088d500b802881c8f203c1a9ea33ee165f47590b47cb142c888c0a263e28f97",
+   "keywords": [
+    "C-301 sheet 2 of 3",
+    "Coach general arrangement: end view and cross-section",
+    "coach"
+   ],
+   "parts": []
+  },
+  {
+   "number": "C-301 sheet 3 of 3",
+   "title": "Coach general arrangement: assemblies, sheet map and open items",
+   "rev": "V16S2-A",
+   "date": "2026-12-10",
+   "group": "coach",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/C-301-3.html",
+   "pdf": "drawings-current/sheets/C-301-3.pdf",
+   "thumbnail": "drawings-current/thumbs/C-301-3.jpg",
+   "sha256": "8403b2bb9b5519ee7fed34411f5e5090f8a49a6abaa5da7acebb59af135cba33",
+   "keywords": [
+    "C-301 sheet 3 of 3",
+    "Coach general arrangement: assemblies, sheet map and open items",
+    "coach"
+   ],
+   "parts": []
+  },
+  {
+   "number": "C-302 sheet 1 of 4",
+   "title": "Coach underframe: plan, elevation and section",
+   "rev": "V16S2-A",
+   "date": "2026-12-09",
+   "group": "coach",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/C-302-1.html",
+   "pdf": "drawings-current/sheets/C-302-1.pdf",
+   "thumbnail": "drawings-current/thumbs/C-302-1.jpg",
+   "sha256": "4c0305633e4fe4d055e7fc0546caa835b3eccbd821e7633455d29805f517324f",
+   "keywords": [
+    "C-302 sheet 1 of 4",
+    "Coach underframe: plan, elevation and section",
+    "coach"
+   ],
+   "parts": []
+  },
+  {
+   "number": "C-302 sheet 2 of 4",
+   "title": "Coach underframe: parts list",
+   "rev": "V16S2-A",
+   "date": "2026-12-09",
+   "group": "coach",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/C-302-2.html",
+   "pdf": "drawings-current/sheets/C-302-2.pdf",
+   "thumbnail": "drawings-current/thumbs/C-302-2.jpg",
+   "sha256": "b538362590a62cd89cd8949e7f642ab316751a710647bfb82fe838d05d2e6678",
+   "keywords": [
+    "C-302 sheet 2 of 4",
+    "Coach underframe: parts list",
+    "coach"
+   ],
+   "parts": []
+  },
+  {
+   "number": "C-302 sheet 3 of 4",
+   "title": "Coach underframe: pivot post base details",
+   "rev": "V16S2-A",
+   "date": "2026-12-09",
+   "group": "coach",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/C-302-3.html",
+   "pdf": "drawings-current/sheets/C-302-3.pdf",
+   "thumbnail": "drawings-current/thumbs/C-302-3.jpg",
+   "sha256": "565ef60f64d3ffc36a1a1b4b7d93ee0260a09595a8112ff07923e1f280f6fc72",
+   "keywords": [
+    "C-302 sheet 3 of 4",
+    "Coach underframe: pivot post base details",
+    "coach"
+   ],
+   "parts": []
+  },
+  {
+   "number": "C-302 sheet 4 of 4",
+   "title": "Coach underframe: weld schedule and open items",
+   "rev": "V16S2-A",
+   "date": "2026-12-09",
+   "group": "coach",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/C-302-4.html",
+   "pdf": "drawings-current/sheets/C-302-4.pdf",
+   "thumbnail": "drawings-current/thumbs/C-302-4.jpg",
+   "sha256": "87332a509d5eb022702f617cfb8f8766726222df721d8dd9b669d61850f188f9",
+   "keywords": [
+    "C-302 sheet 4 of 4",
+    "Coach underframe: weld schedule and open items",
+    "coach"
+   ],
+   "parts": []
+  },
+  {
+   "number": "C-303 sheet 1 of 3",
+   "title": "Coach truck: plan, side elevation and section",
+   "rev": "V16S2-A",
+   "date": "2026-12-10",
+   "group": "coach",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/C-303-1.html",
+   "pdf": "drawings-current/sheets/C-303-1.pdf",
+   "thumbnail": "drawings-current/thumbs/C-303-1.jpg",
+   "sha256": "7bfddc41326d1b6f0cce2bf8ee363ca2b1a7a568c98b0b918fc711e8a0427983",
+   "keywords": [
+    "C-303 sheet 1 of 3",
+    "Coach truck: plan, side elevation and section",
+    "coach"
+   ],
+   "parts": []
+  },
+  {
+   "number": "C-303 sheet 2 of 3",
+   "title": "Coach truck: parts list and weld schedule",
+   "rev": "V16S2-A",
+   "date": "2026-12-10",
+   "group": "coach",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/C-303-2.html",
+   "pdf": "drawings-current/sheets/C-303-2.pdf",
+   "thumbnail": "drawings-current/thumbs/C-303-2.jpg",
+   "sha256": "a9ff043eabec2ab654af54b4ef3b3f1623a46128fb8d0ba0be92ed042c31631a",
+   "keywords": [
+    "C-303 sheet 2 of 3",
+    "Coach truck: parts list and weld schedule",
+    "coach"
+   ],
+   "parts": []
+  },
+  {
+   "number": "C-303 sheet 3 of 3",
+   "title": "Coach truck: wheelset, centre plate, notes and missing items",
+   "rev": "V16S2-A",
+   "date": "2026-12-10",
+   "group": "coach",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/C-303-3.html",
+   "pdf": "drawings-current/sheets/C-303-3.pdf",
+   "thumbnail": "drawings-current/thumbs/C-303-3.jpg",
+   "sha256": "dbb04b7394de6e2490eac1c9f62839ed624f18fb562942cadb09762204836944",
+   "keywords": [
+    "C-303 sheet 3 of 3",
+    "Coach truck: wheelset, centre plate, notes and missing items",
+    "coach"
+   ],
+   "parts": []
+  },
+  {
+   "number": "C-304 sheet 1 of 3",
+   "title": "Coach stairs and posts: stowed stair and pivot post",
+   "rev": "V16S2-A",
+   "date": "2026-12-10",
+   "group": "coach",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/C-304-1.html",
+   "pdf": "drawings-current/sheets/C-304-1.pdf",
+   "thumbnail": "drawings-current/thumbs/C-304-1.jpg",
+   "sha256": "2b69b592f9f035c8a7ce8a4392b70fc7263948dd37e4dc6d0b1e38828b74cd3f",
+   "keywords": [
+    "C-304 sheet 1 of 3",
+    "Coach stairs and posts: stowed stair and pivot post",
+    "coach"
+   ],
+   "parts": []
+  },
+  {
+   "number": "C-304 sheet 2 of 3",
+   "title": "Coach stairs and posts: post base details",
+   "rev": "V16S2-A",
+   "date": "2026-12-10",
+   "group": "coach",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/C-304-2.html",
+   "pdf": "drawings-current/sheets/C-304-2.pdf",
+   "thumbnail": "drawings-current/thumbs/C-304-2.jpg",
+   "sha256": "dec6336566b7210ac00565a9653f3534a3ff0a7562384d76f739fcbec4afe91d",
+   "keywords": [
+    "C-304 sheet 2 of 3",
+    "Coach stairs and posts: post base details",
+    "coach"
+   ],
+   "parts": []
+  },
+  {
+   "number": "C-304 sheet 3 of 3",
+   "title": "Coach stairs and posts: parts list, welds and open items",
+   "rev": "V16S2-A",
+   "date": "2026-12-10",
+   "group": "coach",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/C-304-3.html",
+   "pdf": "drawings-current/sheets/C-304-3.pdf",
+   "thumbnail": "drawings-current/thumbs/C-304-3.jpg",
+   "sha256": "62405ec624def8ba9066d924d1132bdfaee8833b21029d6543863ba5606a1ad3",
+   "keywords": [
+    "C-304 sheet 3 of 3",
+    "Coach stairs and posts: parts list, welds and open items",
+    "coach"
+   ],
+   "parts": []
+  },
+  {
+   "number": "C-347",
+   "title": "Coach axle journal",
+   "rev": "C4.5",
+   "date": "2026-10-28",
+   "group": "coach",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/C-347.html",
+   "pdf": "drawings-current/sheets/C-347.pdf",
+   "thumbnail": "drawings-current/thumbs/C-347.jpg",
+   "sha256": "93077235dfb46a9070c5f79688e8ab613e9b63a244565c26a78ce10699513764",
+   "keywords": [
+    "C-347",
+    "Coach axle journal",
+    "coach"
+   ],
+   "parts": []
+  },
+  {
+   "number": "K-401",
+   "title": "Track, rail and clearance outline",
+   "rev": "L2",
+   "date": "2026-10-27",
+   "group": "track",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/K-401.html",
+   "pdf": "drawings-current/sheets/K-401.pdf",
+   "thumbnail": "drawings-current/thumbs/K-401.jpg",
+   "sha256": "ab51afa6ad5ab47aacc46363302b644287eaa8257e3c252b33c6e9a7fecf1332",
+   "keywords": [
+    "K-401",
+    "Track, rail and clearance outline",
+    "track"
+   ],
+   "parts": []
+  },
+  {
+   "number": "TP-6040",
+   "title": "Tie plate, flat, for 60 lb rail",
+   "rev": "A",
+   "date": "2026-10-28",
+   "group": "track",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/TP-6040.html",
+   "pdf": "drawings-current/sheets/TP-6040.pdf",
+   "thumbnail": "drawings-current/thumbs/TP-6040.jpg",
+   "sha256": "207b26a8aea42885bf40d4ef57f2f5962723495d4eb0995c5356554bedf95d73",
+   "keywords": [
+    "TP-6040",
+    "Tie plate, flat, for 60 lb rail",
+    "track"
+   ],
+   "parts": []
+  }
+ ]
 }

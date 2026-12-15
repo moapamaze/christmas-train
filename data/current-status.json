@@ -1,36 +1,41 @@
 {
-  "as_of": "2026-12-05",
-  "as_of_label": "5 December 2026, America/Los_Angeles",
-  "stamp": "PROPOSED — not for fabrication until PE review",
+  "as_of": "2026-12-15",
+  "as_of_label": "15 December 2026, America/Los_Angeles",
+  "stamp": "PROPOSED — not issued for construction, not PE-reviewed",
   "tested": "Nothing has been physically built, weighed or tested.",
   "pe": "No package has been reviewed or stamped by a PE.",
   "revs": [
     {
       "id": "loco",
       "name": "Locomotive No. 27",
-      "rev": "v13AB",
-      "short": "v13AB study",
-      "note": "Staged study, not adopted, and not a fabrication release. Aluminium roof bows (Z2) and the nose stack removed (Z2N). Proposed study mass 19,852.10 kg (Z2N configuration). Source: v13AB results, 5 Dec 2026."
-    },
-    {
-      "id": "coach",
-      "name": "Coaches C1–C4",
-      "rev": "v16s",
-      "short": "v16s (v16r superseded)",
-      "note": "Proposed staged package. v16s supersedes v16r. Pivot plate and gusset are A572 Grade 50 with a mill certificate. Floor-cut tolerance is still missing. Release needs a Stress pass, PE review and owner approval."
+      "rev": "v13T datum C",
+      "short": "v13T datum C (staged)",
+      "note": "Staged 3D model with the corrected truck pivot position. Later changes are staged proposals, not adopted. Restart grip is open."
     },
     {
       "id": "tender",
       "name": "Tender",
-      "rev": "r20f5",
-      "short": "r20f5",
-      "note": "Proposed. Staged from r20f4 after the J-AC rear-saddle Z980 ruling (4 Dec 2026). Catalogue figures are not vendor-confirmed."
+      "rev": "r20f6r",
+      "short": "r20f6r (staged proposal)",
+      "note": "Newest staged tender 3D model, 14 Dec 2026, not adopted. Shop sheets T-201 Rev D2."
+    },
+    {
+      "id": "coach",
+      "name": "Coaches C1–C4",
+      "rev": "v16s2",
+      "short": "v16s2",
+      "note": "Coach wheel and rail contact is open. Shop sheets C-301 to C-304 rev V16S2-A, for review."
+    },
+    {
+      "id": "track",
+      "name": "Track",
+      "rev": "basis rev 3.2o7 (provisional)",
+      "short": "3.2o7",
+      "note": "60 lb rail, 36 in gauge."
     }
   ],
-  "historical_site_ledger": {
-    "rev": "ML-2",
-    "written": "2026-11-02",
-    "file": "data/mass_ledger.json",
-    "note": "The November 2026 site ledger is kept as a historical record. It is not the current design basis."
+  "previous": {
+    "file": "archive/2026-12-15/data_current-status.json",
+    "as_of": "2026-12-05"
   }
 }
