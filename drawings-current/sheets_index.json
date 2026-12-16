@@ -884,6 +884,57 @@
     "track"
    ],
    "parts": []
+  },
+  {
+   "number": "Electrical plan E3.8 staged",
+   "title": "Electrical, controls and safety plan",
+   "rev": "E3.8 staged",
+   "date": "2026-11-23",
+   "group": "electrical",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/E-PLAN-E38.html",
+   "source": "drawings-current/sheets/E-PLAN-E38.md",
+   "sha256": "5252cb551a0959e0b809597296aee88e972db4e755b284a8cc4d324bdb6e2f54",
+   "keywords": [
+    "Electrical plan E3.8 staged",
+    "Electrical, controls and safety plan",
+    "electrical"
+   ],
+   "parts": []
+  },
+  {
+   "number": "I/O map E3.8 staged",
+   "title": "Controller I/O map delta",
+   "rev": "E3.8 staged",
+   "date": "2026-11-23",
+   "group": "electrical",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/E-IO-MAP-E38.html",
+   "source": "drawings-current/sheets/E-IO-MAP-E38.md",
+   "sha256": "739383254eccd98734b49ccb5226be40fbf3d3fff10923e2b0087188a108cae9",
+   "keywords": [
+    "I/O map E3.8 staged",
+    "Controller I/O map delta",
+    "electrical"
+   ],
+   "parts": []
+  },
+  {
+   "number": "PL sheet E3.8 staged",
+   "title": "Performance level sheet: vent function with split channels",
+   "rev": "E3.8 staged",
+   "date": "2026-11-23",
+   "group": "electrical",
+   "status": "FOR REVIEW - PROPOSED",
+   "page": "drawings-current/E-PL-E38.html",
+   "source": "drawings-current/sheets/E-PL-E38.md",
+   "sha256": "92023580ce060777f841be6e5a4ca2880ade67530f64ae7fc2d454f634dca553",
+   "keywords": [
+    "PL sheet E3.8 staged",
+    "Performance level sheet: vent function with split channels",
+    "electrical"
+   ],
+   "parts": []
   }
  ]
 }
