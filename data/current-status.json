@@ -33,9 +33,5 @@
       "short": "3.2o7",
       "note": "60 lb rail, 36 in gauge."
     }
-  ],
-  "previous": {
-    "file": "archive/2026-12-15/data_current-status.json",
-    "as_of": "2026-12-05"
-  }
+  ]
 }

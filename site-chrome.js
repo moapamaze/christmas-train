@@ -1,5 +1,5 @@
 /* Pulsipher Farms Christmas Train - shared header, status banner and site search.
-   Works on current pages (static .pf-header) and archived pages (header injected). */
+   Works on pages with a static .pf-header and injects one where it is missing. */
 (function () {
   "use strict";
   var me = document.currentScript;
@@ -9,7 +9,6 @@
     ["coaches.html", "Coaches"], ["track.html", "Track"], ["electrical.html", "Electrical"], ["drawings-index.html", "Drawings"], ["findings.html", "Findings"],
     ["status.html", "Status"]];
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
-  function isArchive() { return /\/archive\//.test(location.pathname) || (document.body && document.body.getAttribute("data-superseded") === "true"); }
 
   function css() {
     if (document.getElementById("pf-chrome-css")) return;
@@ -29,11 +28,6 @@
     var b = document.createElement("div"); b.className = "pf-banner"; b.setAttribute("role", "note");
     b.innerHTML = "<b>PROPOSED design</b> — not finished, not for building, not reviewed by a professional engineer. Nothing has been built or tested. <a href=\"" + J("status.html") + "\">What is current</a>";
     h.parentNode.insertBefore(b, h.nextSibling);
-    if (isArchive()) {
-      var a = document.createElement("div"); a.className = "pf-superseded-flag";
-      a.innerHTML = "<b>Archived page.</b> This is an old working page kept for the record (moved to the archive on 5 Dec 2026). It is <b>not</b> the current design. See the <a href=\"" + J("index.html") + "\">current site</a> or the <a href=\"" + J("archive.html") + "\">archive index</a>.";
-      b.parentNode.insertBefore(a, b.nextSibling);
-    }
   }
   // ---- search ----
   var idx = null, docs = null, loading = null;
