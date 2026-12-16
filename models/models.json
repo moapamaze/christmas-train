@@ -189,10 +189,10 @@
    "rev": "CAD v16s2",
    "source_step": "coach/COACH_C1C4_PHOTOREAL_v16s2_PROPOSED_STAGED/proposed_cad/PF-C300_coach_regular_F7r5dA8n_STAGED_v16s2_PROPOSED.step",
    "source_sha256": "6e952bb15c9014d577fce0bc63c31ff28dc5800c87a1a1b1a40177ae0b9e6dda",
-   "glb_sha256": "51e3f79894422af43894ae220dfdde530b2077074ca8d99a45fe60407206d69d",
-   "parts": 370,
-   "solids_in_step": 386,
-   "triangles": 52412,
+   "glb_sha256": "06c56fac4c9b45a1c5a79348d6535039b201bcdb1c206cb99faf8bac100e91dc",
+   "parts": 1455,
+   "solids_in_step": 1471,
+   "triangles": 123696,
    "assemblies": {
     "Underframe": 74,
     "Body": 49,
@@ -200,7 +200,8 @@
     "Stairs and pivot posts": 103,
     "End platforms, gates and guards": 16,
     "End equipment: air, electric, chains, lamps": 66,
-    "Floor and ramp plates": 8
+    "Floor and ramp plates": 8,
+    "Interior & equipment": 1085
    },
    "left_out_non_physical": [
     "0212 C4.8r2b Crosby G-2130 1-1-8 shackle envelope A-end Y+177.7",
@@ -227,18 +228,34 @@
     "Body": "C-301-1",
     "End platforms, gates and guards": "C-301-1",
     "End equipment: air, electric, chains, lamps": "C-301-3",
-    "Floor and ramp plates": "C-301-1"
+    "Floor and ramp plates": "C-301-1",
+    "Interior & equipment": "C-301-3"
    },
    "not_in_cad": [
-    "seats and interior",
     "lettering, pinstripes and decor",
-    "roof colour (not specified by Trim)"
+    "roof colour (not specified by Trim)",
+    "electrical conduit, raceways and wiring runs (not modelled in any coach CAD found)",
+    "interior wall and ceiling lining panels (Trim finish is specified, not modelled)",
+    "return-air duct beyond the ERV return grille"
    ],
    "offsets_x": [
     -18.523,
     -30.356,
     -42.189
-   ]
+   ],
+   "interior_sources": [
+    {
+     "file": "coach_package/cad/PF-C301I_regular_interior_only.step",
+     "sha256": "7e21316836b0e8727a8efe9758e5ed31f96e4015652c40ee51f86e397ffaf7c5",
+     "contents": "coach C1-C3 interior only: bench seats, crew flip-up seat, seat stringers, end-platform hoods, AC outdoor and indoor units, ERV roof pod and supply duct"
+    },
+    {
+     "file": "coach_package/cad/PF-C393_regular_with_elec_brake_provisions.step",
+     "sha256": "18dfe8c2e6c4d8c0685e5cc36f05a11cb4c2ce61e07c3b52afe292748393b2e7",
+     "contents": "coach C1-C3 electrical provisions: only the parts named ELEC (lights, PA speakers, panels, switches, glands); duplicates of the interior file left out"
+    }
+   ],
+   "interior_note": "Interior and equipment solids are from earlier coach CAD in coach coordinates (same datum as v16s2: floor top Z813, side walls |Y|1397). They were placed as modelled, with no move or resize. Later coach changes to window posts, crossmembers and stowed stairs do not touch the interior positions."
   },
   "coachA": {
    "file": "PF-C300A_coach_C4_v16s2_parts.glb",
@@ -246,10 +263,10 @@
    "rev": "CAD v16s2",
    "source_step": "coach/COACH_C1C4_PHOTOREAL_v16s2_PROPOSED_STAGED/proposed_cad/PF-C300A_coach_accessible_F7r5dA8n_STAGED_v16s2_PROPOSED.step",
    "source_sha256": "4b8e260ae5edf3a53a00bbb5cfb1becb24e233385744df9c9e82c9de64897d99",
-   "glb_sha256": "41a3a5e1b8fc252e7dac176bbd2365d44ceef716997c956985cffd5933631890",
-   "parts": 442,
-   "solids_in_step": 461,
-   "triangles": 60444,
+   "glb_sha256": "8fe3c21ab85bcd3f9f83562fef0dd7c127f86492a1b131a240bddb8dd45de217",
+   "parts": 1176,
+   "solids_in_step": 1197,
+   "triangles": 100732,
    "assemblies": {
     "Underframe": 89,
     "Body": 57,
@@ -257,7 +274,8 @@
     "Stairs and pivot posts": 121,
     "End platforms, gates and guards": 16,
     "End equipment: air, electric, chains, lamps": 104,
-    "Floor and ramp plates": 1
+    "Floor and ramp plates": 1,
+    "Interior & equipment": 734
    },
    "left_out_non_physical": [
     "0236 C4.8r2b Crosby G-2130 1-1-8 shackle envelope A-end Y+177.7",
@@ -278,7 +296,9 @@
     "0329 C4.8 TBC flange lubricator KEEP-OUT AW WFL-APP 24x49x300 -",
     "0330 C4.8 TBC stick-loading access zone 300 behind rear cap, le",
     "0422 PROPOSED v16s2 J-AC saddle nose envelope R>=250 A-end, translated +80 mm (ESTIMATE)",
-    "0425 PROPOSED v16s2 J-AC saddle nose envelope R>=250 B-end, translated +80 mm (ESTIMATE)"
+    "0425 PROPOSED v16s2 J-AC saddle nose envelope R>=250 B-end, translated +80 mm (ESTIMATE)",
+    "GHOST: 0016 WB1 folding seat DEPLOYED envelope (ghost)",
+    "GHOST: 0033 WB2 folding seat DEPLOYED envelope (ghost)"
    ],
    "asm_sheets": {
     "Underframe": "C-302-1",
@@ -287,14 +307,31 @@
     "Body": "C-301-1",
     "End platforms, gates and guards": "C-301-1",
     "End equipment: air, electric, chains, lamps": "C-301-3",
-    "Floor and ramp plates": "C-301-1"
+    "Floor and ramp plates": "C-301-1",
+    "Interior & equipment": "C-301-3"
    },
    "not_in_cad": [
-    "seats, wheelchair spaces and interior",
     "lettering and decor",
-    "roof colour (not specified by Trim)"
+    "roof colour (not specified by Trim)",
+    "electrical conduit, raceways and wiring runs (not modelled in any coach CAD found)",
+    "interior wall and ceiling lining panels (Trim finish is specified, not modelled)",
+    "return-air duct beyond the ERV return grille"
    ],
-   "offset_x": -54.022
+   "offset_x": -54.022,
+   "interior_sources": [
+    {
+     "file": "coach_package/cad_ml2/C4_fitout_c542b_STAGED/PF-C302I_accessible_fitout_only_c542b.step",
+     "sha256": "c4628ab9ef11088ff05eddb4a84384ae020be0cd68499750cc2f33a89967e789",
+     "contents": "coach C4 fit-out c542b (staged, not issued): seats, wheelchair bays and folding seats, end-platform hoods, AC outdoor and indoor units, ERV roof pod and supply duct"
+    },
+    {
+     "file": "coach_package/cad/PF-C394_coach4_with_elec_brake_provisions.step",
+     "sha256": "7118dd55bf22eb8a5e1381ea54eb1c7a3754d90700aa95ec3d56b07b3841d62e",
+     "contents": "coach C4 electrical provisions: only the parts named ELEC; duplicates of the fit-out file left out"
+    }
+   ],
+   "interior_note": "Interior and equipment solids are from earlier coach CAD in coach coordinates (same datum as v16s2: floor top Z813, side walls |Y|1397). They were placed as modelled, with no move or resize. Later coach changes to window posts, crossmembers and stowed stairs do not touch the interior positions."
   }
- }
+ },
+ "updated": "2026-12-15: coach interiors and equipment added"
 }

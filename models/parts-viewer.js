@@ -198,6 +198,7 @@ function showInfo(p) {
     '<tr><th>Position on the car (CAD)</th><td>X ' + bb[0].toFixed(0) + ' to ' + bb[1].toFixed(0) + ', Y ' + bb[2].toFixed(0) + ' to ' + bb[3].toFixed(0) + ', Z ' + bb[4].toFixed(0) + ' to ' + bb[5].toFixed(0) + ' mm</td></tr>' +
     '<tr><th>Solid volume (CAD)</th><td>' + p.ud.vol_cm3.toLocaleString() + ' cm³</td></tr>' +
     '<tr><th>Mass</th><td>' + (mass ? esc(mass) : 'not mapped (the mass ledgers book grouped and change rows, not one row per CAD solid)') + '</td></tr>' +
+    '<tr><th>Source CAD</th><td>' + (p.ud.src ? esc(p.ud.src) : esc((M.cars[p.car.key].source_step || '') + ' (' + (M.cars[p.car.key].rev || '') + ')')) + ' · PROPOSED</td></tr>' +
     '<tr><th>Drawing sheet</th><td>' + (sheet ? '<a href="drawings-current/' + sheet + '.html">' + sheet + '</a>' : 'no sheet page mapped yet') + '</td></tr></table>' +
     (env ? '<p class="small pv-warn">Shown as a space envelope or stand-in block in the CAD, not the final part shape.</p>' : '') +
     '<p class="btns"><button id="pv-iso1">Isolate this part</button><button id="pv-hide1">Hide this part</button><button id="pv-zoom1">Zoom to it</button></p>' +
