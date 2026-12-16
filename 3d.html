@@ -1,56 +1,72 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>3D model · Pulsipher Farms Christmas Train</title>
-<meta name="description" content="True-scale 3D model of the Pulsipher Farms Christmas Train.">
+<meta name="description" content="True-scale, part-by-part 3D model of the Pulsipher Farms Christmas Train, built from the CAD files.">
 <link rel="stylesheet" href="site.css"><link rel="stylesheet" href="site-chrome.css"><script type="importmap">{"imports":{"three":"./vendor/three/three.module.min.js","three/addons/":"./vendor/three/addons/"}}</script>
 <style>
-/* 3D page on phones: compact heading, viewer straight after the buttons, wide rather than tall so the loco fills it. */
-@media (max-width: 760px) {
-  body.page-3d main{padding-top:6px}
-  body.page-3d h1{font-size:24px;margin:2px 0 6px}
-  body.page-3d .viewer-controls{display:flex;flex-wrap:wrap;gap:0 10px}
-  body.page-3d .btns{margin:3px 0}
-  body.page-3d .btns button{font-size:14px;padding:6px 10px;min-height:36px}
-  body.page-3d #viewer{height:auto;aspect-ratio:4/3;min-height:0;max-height:72svh}
-  body.page-3d main{display:flex;flex-direction:column}
-  body.page-3d main > *{order:5}
-  body.page-3d main > h1{order:1}
-  body.page-3d main > .viewer-controls{order:2}
-  body.page-3d main > #viewer{order:3}
-  body.page-3d main > .lead{order:4;font-size:15px;margin:10px 0 4px}
-}
+body.page-3d main{max-width:1500px}
+.pv-wrap{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:12px;align-items:start}
+.pv-side{border:1px solid #d5dbe0;border-radius:12px;padding:8px;background:#fff;max-height:min(78svh,820px);display:flex;flex-direction:column}
+#pv-search{width:100%;box-sizing:border-box;font-size:15px;padding:7px 9px;border:1px solid #b9c3ca;border-radius:8px}
+#pv-tree,#pv-results{overflow:auto;flex:1;margin-top:6px;font-size:13px}
+.pv-side details summary{cursor:pointer;display:flex;align-items:center;gap:6px;padding:3px 2px;border-bottom:1px solid #eef1f3}
+.pv-car>summary{font-weight:700;font-size:14px}
+.pv-asm{margin-left:10px}.pv-list{margin-left:12px}
+.pv-part{display:flex;align-items:center;gap:6px;padding:2px 2px;border-bottom:1px dotted #eef1f3;cursor:pointer}
+.pv-part.sel{background:#ffe9c7}
+.pv-lbl{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pv-n{color:#6b7780;font-weight:400;font-size:12px}
+.pv-act button{font-size:11px;padding:1px 5px;margin-left:2px;border:1px solid #c3ccd2;border-radius:5px;background:#f6f8f9;cursor:pointer}
+.pv-off .pv-lbl{color:#9aa4ab}
+#viewer{height:min(78svh,820px)}
+.pv-banner{position:absolute;left:10px;top:8px;background:rgba(255,255,255,.85);border-radius:6px;padding:3px 8px;font:600 12px/1.3 system-ui,sans-serif;color:#7a2e00;pointer-events:none}
+#pv-info{border:1px solid #d5dbe0;border-radius:12px;padding:8px 12px;margin-top:10px;background:#fff}
+#pv-info h3{margin:4px 0;font-size:16px;word-break:break-word}
+.pv-tab th{text-align:left;font-weight:600;padding:3px 10px 3px 0;vertical-align:top;white-space:nowrap}.pv-tab td{padding:3px 0}
+.pv-warn{color:#8a3b00;font-weight:600}
+.pv-row{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;margin:6px 0}
+.pv-row label{font-size:14px}
+#pv-explode{width:200px;vertical-align:middle}
+@media (max-width: 900px){.pv-wrap{grid-template-columns:1fr}.pv-side{max-height:50svh}#viewer{height:auto;aspect-ratio:4/3;max-height:70svh;min-height:0}}
 </style>
 </head><body class="page-3d">
-<header class="pf-header"><div class="in"><a class="pf-brand" href="index.html">Pulsipher Farms Christmas Train<small>PUBLIC DESIGN RECORD</small></a><nav class="pf-nav" aria-label="Main"><a href="index.html">Home</a><a href="3d.html" aria-current="page">3D model</a><a href="locomotive.html">Locomotive</a><a href="tender.html">Tender</a><a href="coaches.html">Coaches</a><a href="track.html">Track</a><a href="electrical.html">Electrical</a><a href="drawings-index.html">Drawings</a><a href="status.html">Status</a><a href="archive.html">Archive</a></nav></div></header>
+<header class="pf-header"><div class="in"><a class="pf-brand" href="index.html">Pulsipher Farms Christmas Train<small>PUBLIC DESIGN RECORD</small></a><nav class="pf-nav" aria-label="Main"><a href="index.html">Home</a><a href="3d.html" aria-current="page">3D model</a><a href="locomotive.html">Locomotive</a><a href="tender.html">Tender</a><a href="coaches.html">Coaches</a><a href="track.html">Track</a><a href="electrical.html">Electrical</a><a href="drawings-index.html">Drawings</a><a href="findings.html">Findings</a><a href="status.html">Status</a></nav></div></header>
 <main>
-
-<h1>3D model</h1>
-<p class="lead">True scale, built straight from the current CAD files. Drag to turn, pinch to zoom, two fingers to move. The person standing by the track is 6 ft tall.</p>
+<h1>3D model, part by part</h1>
+<p class="lead">True scale, straight from the CAD files. Every part is its own piece: click one to see its name, size and drawing sheet. Use the explode slider to pull the parts apart. <span class="tag">PROPOSED</span> not for fabrication.</p>
 <div class="viewer-controls">
-<div class="btns" role="group" aria-label="What to show">
-<button data-set="train">Whole train</button><button data-set="loco" aria-pressed="true">Loco</button><button data-set="tender">Tender</button><button data-set="coach">Coach</button><button data-set="coachA">Coach C4</button></div>
-<div class="btns" role="group" aria-label="View"><button data-view="side">Side</button><button data-view="q34" aria-pressed="true">3/4</button><button data-view="top">Top</button></div>
+<div class="btns" role="group" aria-label="What to show"><button data-set="train">Whole train</button><button data-set="loco" aria-pressed="true">Loco</button><button data-set="tender">Tender</button><button data-set="coach">Coach C1–C3</button><button data-set="coachA">Coach C4</button></div>
+<div class="btns" role="group" aria-label="View"><button data-view="q34" aria-pressed="true">3/4</button><button data-view="side">Side</button><button data-view="front">Front</button><button data-view="end">Rear end</button><button data-view="top">Top</button><button id="pv-reset">Reset</button></div>
+<div class="pv-row"><label>Explode <input type="range" id="pv-explode" min="0" max="100" value="0" aria-label="Exploded view"></label>
+<label><input type="checkbox" id="pv-clip"> Section cut</label>
+<label>along <select id="pv-clipaxis"><option value="z">centreline (length-wise)</option><option value="x">across the car</option><option value="y">height (plan cut)</option></select></label>
+<label>position <input type="range" id="pv-clippos" min="0" max="100" value="50" aria-label="Section position"></label></div>
 </div>
-<div id="viewer"><div id="v-status">Loading the 3D model…</div></div>
+<div class="pv-wrap">
+<div><div id="viewer"><div class="pv-banner">PROPOSED · not for fabrication · not PE-reviewed</div><div id="v-status">Loading the 3D model…</div></div>
 <p class="viewer-meta" id="v-caption"></p>
-<p class="small" id="v-source"></p>
+<div id="pv-info"></div></div>
+<aside class="pv-side" aria-label="Parts list"><input id="pv-search" type="search" placeholder="Search parts (e.g. axle, HSS, drawbar)"><p class="small" style="margin:6px 0 0"><button id="pv-showall" disabled>Show all parts</button></p><div id="pv-results" hidden></div><div id="pv-tree"></div></aside>
+</div>
 <noscript><p class="note">The 3D model needs JavaScript and WebGL.</p></noscript>
 <h2>About this model</h2>
 <ul class="plain">
-<li><span class="tag">PROPOSED</span> Made from the CAD solid models: loco <b>v13T datum C</b> (v13T with the corrected truck pivot position, 10 Dec 2026), coaches <b>v16s2</b>. The tender is still shown as <b>r20f2 geometry</b>, an older revision: the current tender head, <b>r20f6r</b> (a staged proposal, not adopted), was issued only as change pieces (delta files), with no full-tender CAD file, so it could not be converted faithfully and the older tender model is kept. No shapes were added or made up.</li>
-<li>Colours follow the Trim finish plan: gloss black loco and tender, black frames and trucks, bare steel wheel treads, brass-look side rods, wood-grain lower coach panels, cream window band and dark chestnut letterboard. The CAD files carry no colours, so colours are assigned by part name.</li>
-<li>The track is drawn to the track basis: 36 in gauge, 60 lb rail (simplified rail shape from its published size), 6 x 8 in x 6 ft ties every 21.8 in, on ballast.</li>
-<li>Cars are spaced by their drawbars on straight track (loco to tender 1,550 mm pin to pin, the others 1,473 mm).</li>
+<li><span class="tag">PROPOSED</span> Each car is the CAD solid model, converted part by part with no shapes added or made up: loco <b>v13T datum C with the rear safety-chain lug (ADD1, 11 Dec 2026)</b>, tender <b>r20f6a</b> full model (11 Dec 2026), coaches <b>v16s2</b>. Part names come straight from the CAD file.</li>
+<li class="pv-warn">Tender: powertrain being revised to a single Cummins 5.9; model shows the earlier Kubota layout. The later tender changes r20f6b to r20f6r exist only as change pieces and are not in this model.</li>
+<li>Sizes in the part panel are the box around the CAD solid, in mm and inches. The shop drawing governs. Masses are not shown per part: the mass ledgers book grouped and change rows, not one row per CAD solid.</li>
+<li>Colours follow the Trim finish plan by part name (gloss black loco and tender, black frames and trucks, bare steel wheel treads, brass-look fittings, wood-grain lower coach panels, cream window band, dark chestnut letterboard). The CAD carries no colours.</li>
+<li>Pure space claims in the CAD (keep-out zones, swing and access envelopes) are left out. Some parts are still drawn in the CAD as stand-in blocks (equipment envelopes); the part panel says so when it is one.</li>
+<li>The track is drawn to the track basis: 36 in gauge, 60 lb rail (simplified rail shape), 6 x 8 in x 6 ft ties. Cars are spaced by their drawbars on straight track.</li>
 </ul>
 <h3>Not in the CAD yet <span class="tag missing">MISSING</span></h3>
 <ul class="plain">
-<li>Loco: the DB-1550 drawbar eye update, and the Trim items — boiler bands, handrails, bell, whistle, headlamp, number plates.</li>
-<li>Tender: shown at the older r20f2 geometry, not the current r20f6r staged proposal. Also not shown: the r20f5 80 mm extension of the rear cord post; lettering.</li>
+<li>Loco: Trim items (boiler bands, handrails, bell, whistle, headlamp, number plates). Other staged loco proposals on separate branches are not merged into this CAD file.</li>
+<li>Tender: the single Cummins 5.9 powertrain, the r20f6b to r20f6r changes, lettering.</li>
 <li>Coaches: seats and interior, lettering and decor. Roof colour is not set yet.</li>
 </ul>
-<p class="small">Files: <a href="models/models.json">model list with source revisions and file checksums</a>. Old models from November are in the <a href="archive.html">archive</a>. The loco v13T and coach v16s models replaced on 15 December 2026 are kept in the archive too: <a href="archive/2026-12-15/models_moved_from_site/PF-L100_loco_v13T.glb">loco v13T</a>, <a href="archive/2026-12-15/models_moved_from_site/PF-C300_coach_C1-C3_v16s.glb">coach C1–C3 v16s</a>, <a href="archive/2026-12-15/models_moved_from_site/PF-C300A_coach_C4_v16s.glb">coach C4 v16s</a>.</p>
-<script type="module" src="models/viewer.js"></script>
+<p class="small">Files: <a href="models/models.json">model list with source CAD revisions, checksums, part counts and the parts left out</a>.</p>
+<script type="module" src="models/parts-viewer.js"></script>
 </main>
-<footer class="pf-foot">Pulsipher Farms Christmas Train, Logandale, Nevada · Public design record, updated 5 December 2026 · PROPOSED design: not for building until a Nevada professional engineer reviews it · No prices are published on this site · <a href="archive.html">Archive of older pages</a></footer>
+<footer class="pf-foot">Pulsipher Farms Christmas Train, Logandale, Nevada · Public design record, 3D model updated 15 December 2026 · PROPOSED design: not for building until a Nevada professional engineer reviews it · No prices are published on this site</footer>
 <script src="site-chrome.js" defer></script>
 </body></html>
