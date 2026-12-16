@@ -15,9 +15,9 @@
     {
       "id": "tender",
       "name": "Tender",
-      "rev": "r20f6r",
-      "short": "r20f6r (staged proposal)",
-      "note": "Newest staged tender 3D model, 14 Dec 2026, not adopted. Shop sheets T-201 Rev D2."
+      "rev": "r21 (Cummins 5.9, PROPOSED); viewer r20f6a",
+      "short": "r21 Cummins (PROPOSED); viewer r20f6a",
+      "note": "3D viewer shows r20f6a (11 Dec 2026) with the earlier Kubota layout. Design direction: single Cummins 5.9 (r21, 15 Dec 2026), PROPOSED, not adopted. Shop sheets T-201 Rev D2 show the earlier Kubota powertrain."
     },
     {
       "id": "coach",

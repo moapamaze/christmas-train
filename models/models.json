@@ -143,7 +143,7 @@
   "tender": {
    "file": "PF-T200_tender_r20f6a_parts.glb",
    "label": "Tender",
-   "rev": "CAD r20f6a full model (11 Dec 2026). Later changes r20f6b to r20f6r exist only as change pieces and are not in this model.",
+   "rev": "CAD r20f6a full model (11 Dec 2026). Later changes r20f6b to r20f6t exist only as change pieces and are not in this model.",
    "source_step": "tender/staged/TENDER_DETAIL_CAD_r20f6a_STAGED_2026-12-11/results/PF-T200_tender_DETAIL_PROPOSED_r20f6a_2026-12-11.step",
    "source_sha256": "3d7433c64499b8c0a53cca787474e37ac69f9b7e5659e7e2a048cfae4556176f",
    "glb_sha256": "383229f681292238567c6607e8b629c8821959fbb2fb1d4e0c2406a2193839c0",
@@ -176,7 +176,7 @@
     "Ballast": "T-201"
    },
    "not_in_cad": [
-    "r20f6b to r20f6r change pieces",
+    "r20f6b to r20f6t change pieces",
     "single Cummins 5.9 powertrain (being revised)",
     "Trim lettering and gold edge trim"
    ],
