@@ -6,7 +6,7 @@
   var ROOT = me && me.src ? me.src.replace(/[^/]+$/, "") : "";
   function J(p) { return ROOT + p; }
   var NAV = [["index.html", "Home"], ["3d.html", "3D model"], ["locomotive.html", "Locomotive"], ["tender.html", "Tender"],
-    ["coaches.html", "Coaches"], ["track.html", "Track"], ["electrical.html", "Electrical"], ["drawings-index.html", "Drawings"],
+    ["coaches.html", "Coaches"], ["track.html", "Track"], ["electrical.html", "Electrical"], ["drawings-index.html", "Drawings"], ["findings.html", "Findings"],
     ["status.html", "Status"]];
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function isArchive() { return /\/archive\//.test(location.pathname) || (document.body && document.body.getAttribute("data-superseded") === "true"); }

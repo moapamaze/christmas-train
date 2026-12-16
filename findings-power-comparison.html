@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Power comparison (diesel-electric vs hydraulic) · Findings · Pulsipher Farms Christmas Train</title>
+<meta name="description" content="Diesel-electric versus hydraulic traction power comparison, for comparison only.">
+<link rel="stylesheet" href="site.css"><link rel="stylesheet" href="site-chrome.css">
+</head><body>
+<header class="pf-header"><div class="in"><a class="pf-brand" href="index.html">Pulsipher Farms Christmas Train<small>PUBLIC DESIGN RECORD</small></a><nav class="pf-nav" aria-label="Main"><a href="index.html">Home</a><a href="3d.html">3D model</a><a href="locomotive.html">Locomotive</a><a href="tender.html">Tender</a><a href="coaches.html">Coaches</a><a href="track.html">Track</a><a href="electrical.html">Electrical</a><a href="drawings-index.html">Drawings</a><a href="findings.html" aria-current="page">Findings</a><a href="status.html">Status</a></nav></div></header>
+<main>
+<p class="small"><a href="findings.html">All findings</a></p>
+<h1>Power comparison (diesel-electric vs hydraulic)</h1>
+<p class="lead">Project findings, dated. <span class="tag">PROPOSED</span></p>
+<div class="note"><b>Not issued for construction.</b> These are project findings for review. Nothing has been built, weighed or tested.</div>
+<p class="small"><b>Labels:</b> <b>V</b> = read from a named record file · <b>E</b> = calculated or derived · <b>A</b> = assumption · <b>MISSING</b> = not in the record, nothing invented. Everything here is <b>PROPOSED</b>: not adopted, not released, not reviewed by a professional engineer. A zero margin counts as a FAIL.</p>
+<p class="small">Related: <a href="tender.html">Tender</a> · <a href="electrical.html">Electrical</a> · <a href="findings-tender-powertrain.html">Tender powertrain</a></p>
+
+<h2>15 December 2026: independent audit of power comparison A <span class="tag">PROPOSED</span></h2>
+<p>Comparison only. Inputs used: 30 kW at the rail, 0.85 generator terminals to rail, 0.90 alternator, 0.80 hydraulic shaft to rail, and 40.132 kW electrical services including auxiliaries (CL1.1, no recovery). All figures are before additional loads.</p>
+<div class="tbl"><table>
+<tr><th>Case</th><th>Independent review figure</th><th>Result</th></tr>
+<tr><td>Diesel-electric, 30 kW at rail, at generator terminals</td><td>75.426 kWe</td><td>Confirmed <span class="tag">E</span></td></tr>
+<tr><td>Diesel-electric, 30 kW at rail, engine</td><td>83.807 kW</td><td>Confirmed <span class="tag">E</span></td></tr>
+<tr><td>Hydraulic, 30 kW at rail, engine</td><td>82.091 kW (82.10 kW rounded up, safe side)</td><td>Confirmed <span class="tag">E</span></td></tr>
+<tr><td>Diesel-electric, 35 kW at rail, at generator terminals</td><td>81.308 kWe</td><td>Confirmed <span class="tag">E</span></td></tr>
+<tr><td>Diesel-electric, 35 kW at rail, engine</td><td>90.343 kW</td><td>Calculated <span class="tag">E</span></td></tr>
+<tr><td>Hydraulic, 35 kW at rail, engine</td><td>88.341 kW</td><td>Calculated <span class="tag">E</span></td></tr>
+</table></div>
+<ul class="plain">
+<li>At 30 kW rail, diesel-electric needs about 1.72 kW more engine power than hydraulic; at 35 kW rail about 2.00 kW more, before additional loads. <span class="tag">E</span></li>
+<li>The Cummins DGDA generator sheet gives 80 kW standby / 72 kW prime. These are generator electrical outputs (kWe), not engine power. <span class="tag">V</span></li>
+<li>With 72 kWe prime and 40.132 kW services, the diesel-electric case leaves about 27.09 kW at the rail (27.08 kW rounded down, safe side), before reserve. <span class="tag">E</span> No standby credit is taken.</li>
+<li>The 72 kWe prime rating must not be used as the engine limit for the hydraulic layout, where traction is taken from the crankshaft. <span class="tag">E</span></li>
+<li>If the 0.80 hydraulic figure means pump output to rail rather than pump shaft to rail, the hydraulic engine figure at 30 kW rail would be about 86.26 kW. <span class="tag">E</span></li>
+</ul>
+<h2>Omissions</h2>
+<ul class="plain">
+<li>Engine-driven loads not included: fan 6.3 kW, brake compressor 3.7 kW, 12 V alternator 1.0 kW, charge pump 1.4 kW. With them, hydraulic at 30 kW rail is about 94.49 kW. <span class="tag">E</span></li>
+<li>Hydraulic oil cooling load. <span class="tag missing">MISSING</span></li>
+<li>Front-drive peak torque rating. <span class="tag missing">MISSING</span></li>
+<li>No restart proof.</li>
+<li>Diesel-electric would need traction generator, rectifier/inverter and traction motors that are not in the current design; masses not assessed.</li>
+</ul>
+
+<p class="small"><a href="findings.html">← All findings</a></p>
+</main>
+<footer class="pf-foot">Pulsipher Farms Christmas Train, Logandale, Nevada · Public design record, updated 15 December 2026 · PROPOSED design: not for building until a Nevada professional engineer reviews it · No prices are published on this site</footer>
+<script src="site-chrome.js" defer></script>
+</body></html>

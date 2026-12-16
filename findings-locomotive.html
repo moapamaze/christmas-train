@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Locomotive · Findings · Pulsipher Farms Christmas Train</title>
+<meta name="description" content="Locomotive findings: rear frame, datum C mass and axle checks, restart grip.">
+<link rel="stylesheet" href="site.css"><link rel="stylesheet" href="site-chrome.css">
+</head><body>
+<header class="pf-header"><div class="in"><a class="pf-brand" href="index.html">Pulsipher Farms Christmas Train<small>PUBLIC DESIGN RECORD</small></a><nav class="pf-nav" aria-label="Main"><a href="index.html">Home</a><a href="3d.html">3D model</a><a href="locomotive.html">Locomotive</a><a href="tender.html">Tender</a><a href="coaches.html">Coaches</a><a href="track.html">Track</a><a href="electrical.html">Electrical</a><a href="drawings-index.html">Drawings</a><a href="findings.html" aria-current="page">Findings</a><a href="status.html">Status</a></nav></div></header>
+<main>
+<p class="small"><a href="findings.html">All findings</a></p>
+<h1>Locomotive</h1>
+<p class="lead">Project findings, dated. <span class="tag">PROPOSED</span></p>
+<div class="note"><b>Not issued for construction.</b> These are project findings for review. Nothing has been built, weighed or tested.</div>
+<p class="small"><b>Labels:</b> <b>V</b> = read from a named record file · <b>E</b> = calculated or derived · <b>A</b> = assumption · <b>MISSING</b> = not in the record, nothing invented. Everything here is <b>PROPOSED</b>: not adopted, not released, not reviewed by a professional engineer. A zero margin counts as a FAIL.</p>
+<p class="small">Related: <a href="locomotive.html">Locomotive</a> · <a href="drawings-current/L-102-1.html">L-102 frame</a> · <a href="drawings-current/L-102R-1.html">L-102R frame weld map</a> · <a href="drawings-current/L-104.3-1.html">L-104.3 rear drawbar pocket</a> · <a href="drawings-current/L-111-1.html">L-111 cab</a></p>
+
+<h2>Locomotive rear frame at the rear chain hookup <span class="tag">PROPOSED</span></h2>
+<ul class="plain">
+<li>11 December 2026: on the datum C frame, the rear frame rail at the rear chain hookup has a utilisation of 1.087 at X6500 (374.9 MPa against 345 MPa). <b>FAIL</b>. <span class="tag">V</span> (Stress report)</li>
+<li>11 December 2026: plate-only fix variants were checked by Stress; all plate-only variants FAIL, best rear value 1.039. <span class="tag">V</span></li>
+<li>14 December 2026: re-checked at the 301 kN chain snatch load, the record frame rear utilisation is 1.227 and the front 1.114. <b>FAIL</b>. <span class="tag">E</span> No plate option in the family studied reaches 1.0 or below (best rear 1.043), and each adds about 160 to 430 kg. <span class="tag">E</span></li>
+<li>Open: a fix that is not plate-only, such as limiting the peak load into the frame. Routes are proposed only; nothing is adopted.</li>
+</ul>
+<h2>15 December 2026: datum C mass and axle checks (independent review, retest A2) <span class="tag">PROPOSED</span></h2>
+<ul class="plain">
+<li>Ledger count: 168 ledger instances, 129 distinct file checksums. Confirmed. <span class="tag">E</span></li>
+<li>Mapped subset: 51 rows, 159 solids, 5,518.8011 kg booked against 5,518.800824 kg measured. Confirmed. <span class="tag">E</span> Wording correction: the aluminium edge angle (D0-EA) also uses density 2700. Densities are assumed. <span class="tag">A</span></li>
+<li>Front axle F1 load on the R4 ledger: 29.672254 kN for the axle, about 14.836 kN per wheel (mean). <span class="tag">E</span></li>
+<li>Axle floor checks on the lightest axle (F1), R4 ledger: short by 8.608 kN against 38.28, 8.667 kN against 38.339 and 10.128 kN against 39.80. <b>All three floors FAIL</b>, on both the R4 and M1 ledgers. <span class="tag">E</span></li>
+<li>Rear wheel caps, high rear wheel, R4 ledger: 26.332 kN against caps of 22.797 and 23.125 kN (short by 3.535 and 3.207 kN). M1 with the bore added back: 26.363 kN. <b>Both rear caps FAIL</b>, on both ledgers. <span class="tag">E</span></li>
+<li>Can 2: the difference between the shell calculation and the CAD kernel (OCP) volume is a kernel volume error, not geometry. The kernel overstates can 2 by 0.222 kg. The geometric can reduction is 465.830 kg; ledger row CAN2-C18 is 0.222 kg heavy. <span class="tag">E</span> This corrects the earlier review wording that called it a geometry anomaly.</li>
+<li>The 1,326 kg at X6960 is a body/spec ballast sensitivity case, not pony ballast. <span class="tag">V</span></li>
+<li>Still open: densities, weights, pony share, drawbar transfer, governing geometry and the limit set.</li>
+</ul>
+<h2>15 December 2026: restart grip budget (independent review B) <span class="tag">PROPOSED</span></h2>
+<ul class="plain">
+<li>The restart budget figures under review reproduced: 540 of 540 cells match. <span class="tag">E</span></li>
+<li>At the 926 gauge, restart margins are 1.0285 / 0.6169 straight and 0.5474 / 0.3902 on the R65 curve, all below the required 1.10. <b>FAIL</b>. <span class="tag">E</span></li>
+<li>A rounding correction: one short-consist row shown as PASS at 30 kN needs 30.04 kN, so it is a <b>FAIL</b>. With C4, two coaches on wet rail need 37.7 kN, not 30 kN. <span class="tag">E</span></li>
+<li>Added-mass figures are numerical only; no ballast credit.</li>
+</ul>
+<h2>15 December 2026: driver wheel budget (independent review A1) <span class="tag">PROPOSED</span></h2>
+<ul class="plain">
+<li>Coach contact mass boundaries 11,581.990 / 11,754.781 kg (at 11.5) and 12,330.699 kg (at 12) reproduced; the nearest rounded displays all FAIL. <span class="tag">E</span></li>
+<li>All mass caps are conditional arithmetic only; no adopted cap and no credit.</li>
+<li>g = 9.80665 is used; values derived with 9.81 are flagged.</li>
+</ul>
+<h2>15 December 2026: cab knee pocket KR1 (independent review) <span class="tag">PROPOSED</span></h2>
+<ul class="plain">
+<li>The knee pocket geometry claims reproduced. <span class="tag">V</span></li>
+<li>The cab back panel (977,265 mm³) overlaps the stand solid completely. Before either is used as a physical solid, the overlap must be reconciled so the panel is not counted twice. Stand wall thickness and material <span class="tag missing">MISSING</span>.</li>
+</ul>
+
+<p class="small"><a href="findings.html">← All findings</a></p>
+</main>
+<footer class="pf-foot">Pulsipher Farms Christmas Train, Logandale, Nevada · Public design record, updated 15 December 2026 · PROPOSED design: not for building until a Nevada professional engineer reviews it · No prices are published on this site</footer>
+<script src="site-chrome.js" defer></script>
+</body></html>
